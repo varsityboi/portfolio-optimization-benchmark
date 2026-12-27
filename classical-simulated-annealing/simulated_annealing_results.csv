@@ -1,0 +1,2 @@
+algorithm,num_stocks,stocks_to_select,best_energy,execution_time_seconds,iterations
+Simulated Annealing,25,15,-11164.457504984948,4.540253199986182,100000
