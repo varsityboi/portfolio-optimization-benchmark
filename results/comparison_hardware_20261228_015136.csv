@@ -1,0 +1,7 @@
+method,execution_type,num_stocks,num_selected,best_objective,absolute_gap,relative_gap,normalized_gap,runtime_seconds,runs_reaching_optimum,feasible_probability,mean_objective,optimum_probability,qpu_seconds
+Brute force,local_cpu,10,6,0.2447704247849174,0.0,0.0,0.0,0.0034125999663956463,,,,,
+Simulated annealing (10 runs),local_cpu,10,6,0.2447704247849174,0.0,0.0,0.0,13.311983869998949,10.0,,,,
+Random guessing (exact),theory,10,6,0.2447704247849174,0.0,0.0,0.0,,,0.205078125,38.854598124467884,0.0009765625,
+QAOA noiseless (exact),local_simulator_noiseless,10,6,0.2447704247849174,0.0,0.0,0.0,,,0.45488610055144213,10.26026490818263,0.00219012514978931,
+QAOA noisy simulator,local_simulator_noisy,10,6,0.2447704247849174,0.0,0.0,0.0,,,0.410888671875,12.113929206601945,0.001953125,
+QAOA run hardware_20261228_015136,ibm_hardware,10,6,0.2447704247849174,0.0,0.0,0.0,121.87598969996907,,0.42724609375,14.046971638927747,0.003662109375,44.0
