@@ -1,0 +1,100 @@
+PORTFOLIO OPTIMIZATION: RESULTS
+===============================
+
+Problem: pick the best 15 of 25 stocks, using real prices from 2021 to 2025.
+A smaller 10-stock version (pick 6) was also run on IBM hardware.
+
+Energy        QUBO energy of the portfolio. Lower is better.
+Difference    Best energy found minus the actual best. 0 means optimal.
+Valid shots   Measurements that picked exactly the required number of stocks.
+Avg. score    Average objective over all shots, valid or not. Lower is better.
+              (Objective = energy plus a constant, so the optimum is 2.6028
+              for 25 stocks and 0.2448 for 10 stocks.)
+
+
+1. 25 STOCKS, PICK 15
+---------------------
+Actual best energy: -11164.4575 (proven by brute force)
+Best portfolio:     AAPL BAC COST CSCO GOOGL HD JPM KO MA MSFT ORCL PEP PG V WMT
+
+Method                            Best energy    Difference   Time
+Brute force                       -11164.4575    0            40.58 s
+Simulated annealing (10 runs)     -11164.4575    0            4.22 s per run
+QAOA, IBM hardware                -11163.3650    1.0925       24.04 s (4 s QPU)
+QAOA, Qiskit, hardware angles     -11163.5766    0.8809       5.73 s
+QAOA + COBYLA, Qiskit             -11163.8368    0.6207       145.72 s
+QAOA + COBYLA, exact simulation   -11164.1547    0.3028       27.60 s
+Random guessing (typical)         -11163.4374    1.0201       -
+
+Method                            Valid shots            Avg. score
+QAOA, IBM hardware                 936 / 4096 (22.9%)    345.99
+QAOA, Qiskit, hardware angles     1611 / 4096 (39.3%)     61.28
+QAOA + COBYLA, Qiskit             1560 / 4096 (38.1%)    not saved
+QAOA + COBYLA, exact simulation   1693 / 4096 (41.3%)     60.87
+Random guessing (expected)                     9.7%      624.94
+
+Simulated annealing found the optimum in all 10 runs.
+
+
+2. IBM HARDWARE RUN, 25 STOCKS
+------------------------------
+Backend:          ibm_kingston
+Job ID:           dcongl1kg2os73es7vug
+Jobs / shots:     1 job, 4096 shots
+Circuit:          1 QAOA layer, 888 two-qubit gates
+Gamma:            0.0021219 (0.26312 scaled)
+Beta:             -0.21741
+Tuning:           on a local computer, without noise (grid search, then COBYLA)
+Best portfolio:   AAPL BAC COST CRM CSCO GOOGL HD MA MSFT NFLX ORCL PEP PG V WMT
+
+
+3. IBM HARDWARE RUN, 10 STOCKS, PICK 6
+--------------------------------------
+Actual best energy: -391.7338
+Best portfolio:     AAPL BAC COST CRM CSCO GOOGL
+
+Method                            Best energy    Difference   Time
+QAOA + COBYLA, IBM hardware       -391.7338      0            121.88 s (44 s QPU)
+QAOA, Qiskit, hardware angles     -391.7338      0            0.03 s
+QAOA + COBYLA, exact simulation   -391.7338      0            0.67 s
+
+Method                            Valid shots            Avg. score
+QAOA + COBYLA, IBM hardware       1750 / 4096 (42.7%)    14.05
+QAOA, Qiskit, hardware angles     1898 / 4096 (46.3%)    10.17
+QAOA + COBYLA, exact simulation   2178 / 4096 (53.2%)     7.96
+Random guessing (expected)                    20.5%      38.85
+
+Backend:          ibm_kingston
+Jobs / shots:     11 jobs (10 tuning, 1 final), 4096 shots each
+Circuit:          1 QAOA layer, 131 two-qubit gates
+Gamma:            0.015048 (0.16313 scaled)
+Beta:             -0.34433
+Tuning:           starting angles from a local grid search, then 10 COBYLA
+                  tries on the hardware. COBYLA stopped at the 10-try limit,
+                  before it had settled.
+
+
+4. WHAT THE RESULTS SHOW
+------------------------
+- Brute force and simulated annealing found the best 25-stock portfolio.
+  None of the QAOA runs did.
+- QAOA produced far more valid portfolios than random guessing, on both the
+  simulator and the hardware.
+- For the best 25-stock portfolio found, the hardware run was no better than
+  random guessing with the same number of shots.
+- Hardware gave fewer valid shots and worse average scores than the noiseless
+  simulator with the same angles.
+- Finding the 10-stock optimum is not strong evidence for QAOA: there are only
+  1,024 combinations, so 4096 random shots would almost certainly find it.
+- These results do not show a quantum advantage.
+
+
+5. NOTES
+--------
+- Times are not directly comparable. IBM total time includes queueing. The
+  COBYLA times include tuning. The 25-stock hardware time and the
+  "hardware angles" times do not.
+- Each QAOA result is a single run. Small differences in best energy between
+  QAOA runs may be down to chance.
+- "Exact simulation" calculates the average score exactly while tuning.
+  "Qiskit" simulates the circuit and samples 4096 shots.
