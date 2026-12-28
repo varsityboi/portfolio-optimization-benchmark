@@ -1,7 +1,5 @@
-
 import numpy as np
 import yfinance as yf
-import pandas as pd
 from pathlib import Path
 
 # 25 stocks for our experiments
@@ -147,3 +145,6 @@ if __name__ == "__main__":
     print("Original objective:", energy_original)
 
     print("Difference:", energy_original - energy_from_Q)
+
+    # Save the QUBO matrix used by every solver
+    np.save(Path(__file__).parent / "Q.npy", Q)
