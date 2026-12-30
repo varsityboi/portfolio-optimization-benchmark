@@ -20,6 +20,8 @@ Best portfolio:     AAPL BAC COST CSCO GOOGL HD JPM KO MA MSFT ORCL PEP PG V WMT
 Method                            Best energy    Difference   Time
 Brute force                       -11164.4575    0            40.58 s
 Simulated annealing (10 runs)     -11164.4575    0            4.22 s per run
+Genetic algorithm (10 runs)       -11164.4575    0            0.19 s per run
+Particle swarm (10 runs)          -11164.4575    0            0.12 s per run
 QAOA, IBM hardware                -11163.3650    1.0925       24.04 s (4 s QPU)
 QAOA, Qiskit, hardware angles     -11163.5766    0.8809       5.73 s
 QAOA + COBYLA, Qiskit             -11163.8368    0.6207       145.72 s
@@ -33,7 +35,8 @@ QAOA + COBYLA, Qiskit             1560 / 4096 (38.1%)    not saved
 QAOA + COBYLA, exact simulation   1693 / 4096 (41.3%)     60.87
 Random guessing (expected)                     9.7%      624.94
 
-Simulated annealing found the optimum in all 10 runs.
+Simulated annealing and the genetic algorithm found the optimum in all 10 runs,
+particle swarm in 9 of 10. See section 8.
 
 
 2. IBM HARDWARE RUN, 25 STOCKS
@@ -76,8 +79,8 @@ Tuning:           starting angles from a local grid search, then 10 COBYLA
 
 4. WHAT THE RESULTS SHOW
 ------------------------
-- Brute force and simulated annealing found the best 25-stock portfolio.
-  None of the QAOA runs did.
+- Brute force, simulated annealing, the genetic algorithm and particle swarm
+  all found the best 25-stock portfolio. None of the QAOA runs did.
 - QAOA produced far more valid portfolios than random guessing, on both the
   simulator and the hardware.
 - For the best 25-stock portfolio found, the hardware run was no better than
@@ -94,7 +97,169 @@ Tuning:           starting angles from a local grid search, then 10 COBYLA
 - Times are not directly comparable. IBM total time includes queueing. The
   COBYLA times include tuning. The 25-stock hardware time and the
   "hardware angles" times do not.
-- Each QAOA result is a single run. Small differences in best energy between
-  QAOA runs may be down to chance.
+- Each QAOA result in sections 1 to 3 is a single run. Small differences in
+  best energy between those runs may be down to chance.
 - "Exact simulation" calculates the average score exactly while tuning.
   "Qiskit" simulates the circuit and samples 4096 shots.
+
+
+6. TUNING GAMMA AND BETA, 25 STOCKS
+-----------------------------------
+All five methods minimized the same exact, noiseless average score on a local
+computer. No quantum hardware was used for tuning. COBYLA, Powell and L-BFGS-B
+started from the same angles (scaled gamma 0.260000, beta -0.218166, average
+score 62.2462). Differential Evolution (DE) and Bayesian optimization had no
+starting angles: they searched scaled gamma from 0 to 1 and beta from -pi/2 to
+pi/2.
+
+                          COBYLA      Powell      DE          L-BFGS-B    Bayesian
+Gamma (scaled)            0.263119    0.263086    0.263139    0.263120    0.262984
+Gamma (unscaled)          0.00212190  0.00212163  0.00212206  0.00212191  0.00212081
+Beta                      -0.217406   -0.217457   -0.217403   -0.217409   -0.217586
+Expected average score    62.2155     62.2155     62.2155     62.2155     62.2157
+Function evaluations      not saved   46          810         21          70
+Iterations                not saved   2           26          4           60
+Time                      not saved   0.32 s      9.13 s      0.42 s      9.33 s
+Converged                 not saved   yes         yes         yes         not tested
+
+All five reached practically the same angles and score. Because DE and Bayesian
+optimization searched the whole range without a hint, this is strong evidence
+that these are the best one-layer angles in that range. L-BFGS-B needed the
+fewest evaluations, but it started close to the answer. Bayesian optimization
+stops at a fixed budget of 70 evaluations, so it has no convergence test. The
+IBM hardware run and the "hardware angles" runs above used the COBYLA values.
+
+
+7. NUMBER OF SHOTS, AND THE FIVE TUNING METHODS COMPARED, 25 STOCKS
+-------------------------------------------------------------------
+Noiseless Qiskit Aer simulator, 10 runs (seeds 42 to 51) per shot count, with
+fixed gamma and beta. The columns Mean to Worst describe the best objective
+found in each run (optimum: 2.6028). Time is the mean simulation time per run.
+
+In short, for all five methods at 4096 to 50000 shots:
+- COBYLA, Powell, DE, L-BFGS-B and Bayesian optimization performed equally
+  well. Their angles are nearly identical, and none differed clearly from
+  COBYLA at any shot count.
+- More shots found better portfolios on average. The mean best objective fell
+  from about 3.35 at 4096 shots to about 3.01 at 50000.
+- All five beat random guessing on average at every shot count. Its typical
+  best was 3.62 at 4096 shots and 3.19 at 50000.
+- About 40% of shots were valid at every shot count. More shots do not change
+  this share, because it depends on the circuit and its angles.
+- None of the 300 runs found the optimum. The closest was 2.6759 (COBYLA
+  angles, 50000 shots, seed 51), which is 0.0731 above it. One lucky run does
+  not show that the COBYLA angles are better.
+- Further tuning of these two angles is unlikely to help. Getting closer to the
+  optimum needs more shots or a different circuit.
+
+--- tables written by qiskit_rerun.py ---
+
+COBYLA angles (gamma 0.263119 scaled, beta -0.217406)
+ Shots     Mean  Std dev     Best    Worst  Valid shots     Time
+  4096   3.3536   0.2250   2.9825   3.6439       39.61%   5.50 s
+ 10000   3.1964   0.1271   2.9825   3.4311       39.75%   6.30 s
+ 15000   3.1565   0.1058   2.9825   3.2611       39.87%   6.46 s
+ 20000   3.1537   0.1033   2.9825   3.2611       39.87%   7.29 s
+ 30000   3.1091   0.1037   2.9270   3.2494       39.86%  11.27 s
+ 50000   2.9905   0.1732   2.6759   3.2112       39.88%  11.24 s
+
+Powell angles (gamma 0.263086 scaled, beta -0.217457)
+ Shots     Mean  Std dev     Best    Worst  Valid shots     Time
+  4096   3.3209   0.2395   2.9868   3.7463       39.73%   6.01 s
+ 10000   3.1997   0.1565   2.9868   3.4324       39.62%   7.67 s
+ 15000   3.1194   0.1180   2.9395   3.3123       39.75%   9.59 s
+ 20000   3.1081   0.1097   2.9395   3.3123       39.74%  10.12 s
+ 30000   3.0503   0.1554   2.7961   3.3123       39.78%  10.74 s
+ 50000   3.0119   0.1181   2.7961   3.1734       39.74%  11.29 s
+
+DE angles (gamma 0.263139 scaled, beta -0.217403)
+ Shots     Mean  Std dev     Best    Worst  Valid shots     Time
+  4096   3.3817   0.1656   3.1390   3.6633       40.16%   9.89 s
+ 10000   3.2209   0.1952   2.9573   3.5273       40.00%   8.54 s
+ 15000   3.1472   0.1360   2.9573   3.3324       39.93%   9.74 s
+ 20000   3.1095   0.1037   2.9573   3.2831       39.95%  10.31 s
+ 30000   3.0747   0.0756   2.9573   3.1701       39.85%  10.93 s
+ 50000   3.0087   0.0821   2.8907   3.1701       39.87%  10.92 s
+
+L-BFGS-B angles (gamma 0.263120 scaled, beta -0.217409)
+ Shots     Mean  Std dev     Best    Worst  Valid shots     Time
+  4096   3.3049   0.1567   3.0791   3.5127       39.81%   9.61 s
+ 10000   3.2433   0.0940   3.0791   3.3861       39.73%  10.64 s
+ 15000   3.1972   0.1187   2.9754   3.3861       39.76%   9.60 s
+ 20000   3.1506   0.1372   2.9281   3.3237       39.81%   9.67 s
+ 30000   3.1401   0.1323   2.9281   3.3026       39.74%  10.80 s
+ 50000   2.9931   0.0966   2.8419   3.0983       39.83%   9.94 s
+
+Bayesian angles (gamma 0.262984 scaled, beta -0.217586)
+ Shots     Mean  Std dev     Best    Worst  Valid shots     Time
+  4096   3.4069   0.1933   3.1144   3.7212       39.62%   7.17 s
+ 10000   3.2413   0.1129   3.0955   3.4093       39.75%   7.34 s
+ 15000   3.1865   0.1116   3.0199   3.3733       39.77%   7.67 s
+ 20000   3.1114   0.0557   3.0199   3.1879       39.78%   7.73 s
+ 30000   3.0926   0.0688   2.9845   3.1879       39.89%   8.32 s
+ 50000   3.0253   0.1049   2.7706   3.1605       39.92%   8.39 s
+
+Difference from COBYLA in mean best objective, paired by seed (standard error).
+Negative = better than COBYLA. * = larger than 2 standard errors.
+ Shots             Powell                 DE           L-BFGS-B           Bayesian
+  4096  -0.0327 (0.0748)   +0.0281 (0.0947)   -0.0487 (0.0765)   +0.0533 (0.0942)
+ 10000  +0.0033 (0.0606)   +0.0245 (0.0739)   +0.0470 (0.0407)   +0.0449 (0.0600)
+ 15000  -0.0371 (0.0592)   -0.0093 (0.0671)   +0.0407 (0.0260)   +0.0300 (0.0522)
+ 20000  -0.0456 (0.0537)   -0.0442 (0.0565)   -0.0031 (0.0342)   -0.0423 (0.0410)
+ 30000  -0.0588 (0.0583)   -0.0345 (0.0443)   +0.0310 (0.0379)   -0.0166 (0.0461)
+ 50000  +0.0215 (0.0605)   +0.0182 (0.0537)   +0.0026 (0.0537)   +0.0348 (0.0569)
+
+Mean best objective against random guessing (its typical best objective)
+ Shots    COBYLA    Powell        DE  L-BFGS-B  Bayesian    Random
+  4096    3.3536    3.3209    3.3817    3.3049    3.4069    3.6229
+ 10000    3.1964    3.1997    3.2209    3.2433    3.2413    3.4483
+ 15000    3.1565    3.1194    3.1472    3.1972    3.1865    3.3784
+ 20000    3.1537    3.1081    3.1095    3.1506    3.1114    3.3298
+ 30000    3.1091    3.0503    3.0747    3.1401    3.0926    3.2650
+ 50000    2.9905    3.0119    3.0087    2.9931    3.0253    3.1904
+
+--- end of tables ---
+
+Reading the tables:
+- For the same seed, a run with more shots appears to repeat the shots of the
+  shorter run and add new ones, so the rows in each table are not independent.
+- Time measures the circuit simulation, not the optimizer. The runs were done
+  at different times, so small differences in time mean little.
+
+
+8. GENETIC ALGORITHM AND PARTICLE SWARM OPTIMISATION, 25 STOCKS
+---------------------------------------------------------------
+Both found the optimum: GA in all 10 runs, PSO in 9 of 10.
+
+Both are classical methods that search for the portfolio directly. They do not
+use QAOA, gamma or beta. They use the same Q.npy and only ever evaluate
+portfolios of exactly 15 stocks. Each makes 10 runs (seeds 1 to 10) of 100,000
+evaluations, the same number of runs and iterations as simulated annealing.
+
+Genetic Algorithm (GA)
+  File:       classical-simulated-annealing/genetic_algorithm.py
+  Method:     a population of portfolios evolves. Good ones are combined,
+              keeping the stocks they share, and some have one stock swapped.
+  Settings:   population 200, 500 generations, tournament of 3, crossover 0.9,
+              mutation 0.3, best 2 kept
+  Saves to:   results/genetic_algorithm_results.csv
+
+Particle Swarm Optimisation (PSO)
+  File:       classical-simulated-annealing/particle_swarm.py
+  Method:     each particle scores all 25 stocks and picks the top 15. Particles
+              move towards their own best scores and the swarm's best scores.
+  Settings:   200 particles, 500 iterations, inertia 0.729, both pulls 1.49445,
+              maximum velocity 0.5
+  Saves to:   results/particle_swarm_results.csv
+
+Method   Best objective   Mean     Worst    Runs finding optimum   Time per run
+GA       2.6028           2.6028   2.6028   10 / 10                0.19 s
+PSO      2.6028           2.6222   2.7961    9 / 10                0.12 s
+
+The optimum is 2.6028 (energy -11164.4575). Both found the same portfolio as
+brute force. PSO missed it with seed 1, ending 0.1933 above the optimum.
+
+With 10 runs each, 10 / 10 against 9 / 10 does not show that GA is more reliable.
+GA and PSO evaluate 200 portfolios at once, while the simulated annealing code
+evaluates one at a time, so the shorter times partly reflect the code and not
+only the method.

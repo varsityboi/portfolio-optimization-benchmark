@@ -1,0 +1,29 @@
+{
+  "finished_at": "2026-12-30T18:41:53",
+  "optimizer": "Differential Evolution",
+  "num_stocks": 25,
+  "num_selected": 15,
+  "depth": 1,
+  "gamma_scaled": 0.2631387314412238,
+  "gamma": 0.002122057322859222,
+  "beta": -0.21740269830609207,
+  "final_expected_objective": 62.21550588047404,
+  "function_evaluations": 810,
+  "iterations": 26,
+  "optimization_seconds": 9.12984409998171,
+  "converged": true,
+  "message": "Optimization terminated successfully.",
+  "gamma_scaled_bounds": [
+    0.0,
+    1.0
+  ],
+  "beta_bounds": [
+    -1.5707963267948966,
+    1.5707963267948966
+  ],
+  "seed": 42,
+  "popsize": 15,
+  "maxiter": 200,
+  "tol": 1e-05,
+  "polish": false
+}

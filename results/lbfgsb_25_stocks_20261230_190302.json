@@ -1,0 +1,29 @@
+{
+  "finished_at": "2026-12-30T19:03:02",
+  "optimizer": "L-BFGS-B",
+  "num_stocks": 25,
+  "num_selected": 15,
+  "depth": 1,
+  "initial_gamma_scaled": 0.26,
+  "initial_beta": -0.21816615649929116,
+  "gamma_scaled": 0.2631203290660642,
+  "gamma": 0.0021219089186514813,
+  "beta": -0.21740905142953695,
+  "initial_objective": 62.24624047165065,
+  "final_expected_objective": 62.21550486762152,
+  "function_evaluations": 21,
+  "iterations": 4,
+  "optimization_seconds": 0.4235039000050165,
+  "converged": true,
+  "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+  "tolerance": 1e-05,
+  "max_iterations": 100,
+  "gamma_scaled_bounds": [
+    0.0,
+    1.0
+  ],
+  "beta_bounds": [
+    -1.5707963267948966,
+    1.5707963267948966
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "finished_at": "2026-12-30T01:44:47",
+  "optimizer": "Powell",
+  "num_stocks": 25,
+  "num_selected": 15,
+  "depth": 1,
+  "initial_gamma_scaled": 0.26,
+  "initial_beta": -0.21816615649929116,
+  "gamma_scaled": 0.26308561696942984,
+  "gamma": 0.002121628986243009,
+  "beta": -0.21745655801206348,
+  "initial_objective": 62.24624047165065,
+  "final_expected_objective": 62.21551987346163,
+  "function_evaluations": 46,
+  "iterations": 2,
+  "optimization_seconds": 0.31679269997403026,
+  "converged": true,
+  "status": 0,
+  "message": "Optimization terminated successfully.",
+  "tolerance": 1e-05,
+  "initial_step": 0.01,
+  "max_iterations": 100
+}
