@@ -1,0 +1,20 @@
+EXPERIMENT 2: 30 STOCKS, SELECT 18
+
+Actual optimum: objective 2.3891 (energy -14713.9310)
+Best portfolio: ABBV ABT CAT CVX GE GS IBM JNJ LLY LMT LOW MCD MRK NEE PFE UNH WFC XOM
+
+Method                       Best     Mean  Difference   Optimum   Time per run
+Brute force                2.3891   2.3891      0.0000    proven       688.87 s
+Simulated annealing        2.3891   2.3891      0.0000     10/10         3.83 s
+Genetic algorithm          2.3891   2.3891      0.0000     10/10         0.21 s
+Particle swarm             2.3891   2.3937      0.0000      9/10         0.13 s
+QAOA, 4096 shots           2.8618   3.0539      0.4727      0/10         0.96 s
+QAOA, 10000 shots          2.8514   3.0080      0.4623      0/10         1.65 s
+QAOA, 15000 shots          2.8514   2.9782      0.4623      0/10         2.52 s
+QAOA, 20000 shots          2.8514   2.9666      0.4623      0/10         4.01 s
+QAOA, 30000 shots          2.7946   2.9222      0.4055      0/10         4.59 s
+QAOA, 50000 shots          2.5211   2.7985      0.1320      0/10         6.65 s
+
+Difference is the best run minus the optimum. QAOA times are simulation only.
+COBYLA: gamma 0.272766 (scaled), beta -0.210917, 34 evaluations, 0.53 s
+Chance per QAOA shot of measuring the optimum: 1 in 229,209,990 (0.022% in 50000 shots)

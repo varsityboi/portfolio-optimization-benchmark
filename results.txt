@@ -80,7 +80,8 @@ Tuning:           starting angles from a local grid search, then 10 COBYLA
 4. WHAT THE RESULTS SHOW
 ------------------------
 - Brute force, simulated annealing, the genetic algorithm and particle swarm
-  all found the best 25-stock portfolio. None of the QAOA runs did.
+  all found the best 25-stock portfolio. QAOA found it in 1 of its 240 runs with
+  two layers (section 9), which is explained by luck, and in none of the others.
 - QAOA produced far more valid portfolios than random guessing, on both the
   simulator and the hardware.
 - For the best 25-stock portfolio found, the hardware run was no better than
@@ -263,3 +264,148 @@ With 10 runs each, 10 / 10 against 9 / 10 does not show that GA is more reliable
 GA and PSO evaluate 200 portfolios at once, while the simulated annealing code
 evaluates one at a time, so the shorter times partly reflect the code and not
 only the method.
+
+
+9. QAOA WITH TWO LAYERS (P=2), 25 STOCKS
+----------------------------------------
+Question: can QAOA reach the optimum with two layers instead of one?
+
+Answer: not reliably. One of 240 runs found it (L-BFGS-B angles, 50000 shots,
+seed 42), but that was luck. A 50000-shot run has less than a 1% chance of
+finding it, and runs this large were expected to find it about 0.36 times in
+total. The chance of at least one hit was about 30%.
+
+Same problem, seeds (42 to 51), shot counts and noiseless Qiskit Aer simulator
+as section 7. Nothing was run on IBM hardware.
+
+Tuned angles (gammas scaled)
+                          COBYLA      Powell      L-BFGS-B    Bayesian
+Gamma 1                   0.157155    0.188519    0.188665    0.172907
+Gamma 2                   0.664912    0.972577    0.973436    0.863484
+Beta 1                    -0.263322   -0.259350   -0.259258   1.305734
+Beta 2                    -0.069439   -0.054971   -0.054889   -1.504480
+Expected average score    35.78       33.37       33.37       28.78
+Function evaluations      400         410         189         150
+Converged                 no (limit)  yes         yes         not tested
+
+The best p=1 score was 62.22. COBYLA, Powell and L-BFGS-B started from the same
+angles and stayed in that region. Bayesian optimization searched the whole range
+and found a better region, so the choice of method matters at p=2.
+Differential Evolution was stopped before it finished and has no p=2 result.
+
+Mean best objective over 10 seeds (optimum 2.6028). "All" averages these four
+methods. Random is the typical best of random guessing.
+ Shots    COBYLA    Powell  L-BFGS-B  Bayesian   All p=2   All p=1    Random
+  4096    3.2717    3.2974    3.3494    3.2709    3.2973    3.3466    3.6229
+ 10000    3.1426    3.1352    3.2338    3.1752    3.1717    3.2202    3.4483
+ 15000    3.1080    3.0360    3.1818    3.1466    3.1181    3.1649    3.3784
+ 20000    3.1080    3.0194    3.0879    3.1362    3.0879    3.1310    3.3298
+ 30000    3.0143    3.0194    3.0146    3.1204    3.0422    3.0980    3.2650
+ 50000    3.0009    3.0011    2.9400    3.0233    2.9913    3.0052    3.1904
+
+Exact chance of measuring the optimum (calculated, not sampled)
+                          Valid shots    Optimum, per shot     In 50000 shots
+p=1, all four methods     39.9%          1 in 8.16 million     0.61%
+p=2, COBYLA               53.3%          1 in 6.10 million     0.82%
+p=2, Powell               58.8%          1 in 5.53 million     0.90%
+p=2, L-BFGS-B             58.8%          1 in 5.53 million     0.90%
+p=2, Bayesian             61.2%          1 in 5.35 million     0.93%
+
+What this shows:
+- Two layers gave more valid shots: 53% to 61%, against 40% with one layer.
+- The best portfolios found were only slightly better on average, and by
+  50000 shots there was no clear difference from one layer.
+- Among valid portfolios, the optimum was no more likely than any average one
+  (within 1%), with one layer or two. There are 3,268,760 valid portfolios, so
+  QAOA learned to pick 15 stocks but not which 15. A likely reason is that the
+  penalty for picking the wrong number of stocks dominates the average score
+  that the angles are tuned on.
+- Even if every shot were valid, the chance would only be 1 in 3.27 million
+  unless the circuit also learned to prefer good portfolios.
+
+All p=2 results
+ Shots  Angles       Mean  Std dev     Best    Worst  Valid shots     Time  Optimum
+  4096  COBYLA     3.2717   0.2029   2.9270   3.5794       53.61%  18.26 s   0/10
+  4096  Powell     3.2974   0.1480   3.0157   3.4736       58.28%  19.12 s   0/10
+  4096  L-BFGS-B   3.3494   0.1458   3.1854   3.6900       58.80%  14.78 s   0/10
+  4096  Bayesian   3.2709   0.1348   2.9386   3.4305       61.51%  18.71 s   0/10
+ 10000  COBYLA     3.1426   0.1826   2.8378   3.4032       53.37%  18.25 s   0/10
+ 10000  Powell     3.1352   0.1176   2.9540   3.3448       58.65%  20.28 s   0/10
+ 10000  L-BFGS-B   3.2338   0.1348   2.9642   3.3936       58.84%  16.42 s   0/10
+ 10000  Bayesian   3.1752   0.1797   2.8994   3.4305       61.42%  20.63 s   0/10
+ 15000  COBYLA     3.1080   0.1805   2.8378   3.3939       53.40%  18.39 s   0/10
+ 15000  Powell     3.0360   0.1112   2.8751   3.2182       58.74%  21.82 s   0/10
+ 15000  L-BFGS-B   3.1818   0.1331   2.9642   3.3641       58.73%  16.09 s   0/10
+ 15000  Bayesian   3.1466   0.1691   2.8994   3.4305       61.29%  18.34 s   0/10
+ 20000  COBYLA     3.1080   0.1805   2.8378   3.3939       53.39%  18.66 s   0/10
+ 20000  Powell     3.0194   0.0880   2.8751   3.1110       58.75%  14.72 s   0/10
+ 20000  L-BFGS-B   3.0879   0.1361   2.8457   3.2602       58.82%  19.17 s   0/10
+ 20000  Bayesian   3.1362   0.1596   2.8994   3.3901       61.26%  18.22 s   0/10
+ 30000  COBYLA     3.0143   0.1146   2.8378   3.1911       53.34%  19.75 s   0/10
+ 30000  Powell     3.0194   0.0880   2.8751   3.1110       58.77%  17.30 s   0/10
+ 30000  L-BFGS-B   3.0146   0.1072   2.8457   3.2036       58.93%  19.73 s   0/10
+ 30000  Bayesian   3.1204   0.1386   2.8994   3.3053       61.28%  14.62 s   0/10
+ 50000  COBYLA     3.0009   0.1018   2.8378   3.1911       53.37%  20.05 s   0/10
+ 50000  Powell     3.0011   0.0859   2.8751   3.1098       58.86%  17.54 s   0/10
+ 50000  L-BFGS-B   2.9400   0.1406   2.6028   3.0876       58.81%  19.46 s   1/10
+ 50000  Bayesian   3.0233   0.1065   2.8907   3.2007       61.27%  20.51 s   0/10
+
+Files: ibm-qaoa/p2_optimizers.py, ibm-qaoa/fast_simulator.py,
+ibm-qaoa/qiskit_rerun_p2.py. Every run is in results/qiskit_rerun_p2_summary.json.
+
+
+10. EXPERIMENT 2: 30 DIFFERENT STOCKS, PICK 18
+----------------------------------------------
+Question: on a larger problem, do the classical methods still find the optimum
+while QAOA misses it?
+
+Answer: yes. All three classical methods found it. QAOA with one layer (p=1)
+missed it in all 60 runs. Its best result was 2.5211, which is 0.1320 above
+the optimum.
+
+None of the 30 stocks were in the 25-stock problem (Experiment 1, sections 1, 2
+and 6 to 9). Same dates and QUBO formula. Nothing was run on IBM hardware.
+
+Actual optimum     objective 2.3891, energy -14713.9310
+Best portfolio     ABBV ABT CAT CVX GE GS IBM JNJ LLY LMT LOW MCD MRK NEE PFE UNH WFC XOM
+Valid portfolios   86,493,225, all checked by brute force
+
+Classical methods (10 runs each, except brute force)
+Method                    Best     Mean   Optimum   Time per run
+Brute force             2.3891   2.3891    proven      688.87 s
+Simulated annealing     2.3891   2.3891     10/10        3.83 s
+Genetic algorithm       2.3891   2.3891     10/10        0.21 s
+Particle swarm          2.3891   2.3937      9/10        0.13 s
+
+COBYLA tuning, p=1
+Gamma                     0.272766 (scaled), 0.00200239 (unscaled)
+Beta                      -0.210917
+Expected average score    62.32
+Function evaluations      34
+Time                      0.53 s, plus 2.42 s to find the starting angles
+Converged                 yes
+
+QAOA on the noiseless Qiskit Aer simulator (best objective, seeds 42 to 51)
+ Shots      Mean  Std dev     Best    Worst  Valid shots      Time  Optimum
+  4096    3.0539   0.0941   2.8618   3.2046       37.79%    0.96 s    0/10
+ 10000    3.0080   0.1086   2.8514   3.2046       37.84%    1.65 s    0/10
+ 15000    2.9782   0.0776   2.8514   3.0964       37.84%    2.52 s    0/10
+ 20000    2.9666   0.0754   2.8514   3.0964       37.84%    4.01 s    0/10
+ 30000    2.9222   0.0896   2.7946   3.0964       37.76%    4.59 s    0/10
+ 50000    2.7985   0.1609   2.5211   3.0338       37.70%    6.65 s    0/10
+
+Exact chance of measuring the optimum: 1 in 229 million per shot, or 0.022%
+in 50000 shots. For the 25-stock problem it was 1 in 8.16 million, or 0.61%.
+
+What this shows:
+- More shots gave better portfolios on average, but none was the optimum.
+- As with 25 stocks, the optimum was about as likely as an average valid
+  portfolio. QAOA learned to pick 18 stocks, but not which 18.
+- This is evidence about this setup (p=1, COBYLA, a penalty for the wrong number
+  of stocks), not about QAOA in general.
+
+The simulator used a compressed method (matrix product state), because a full
+30-stock simulation needs about 16 GB of memory. Do not compare its times with
+the 25-stock simulations.
+
+Files: experiment2/ (steps 1 to 9). Every run is in experiment2/results/.

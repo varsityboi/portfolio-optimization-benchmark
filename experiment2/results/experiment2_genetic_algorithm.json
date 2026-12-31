@@ -1,0 +1,79 @@
+{
+  "experiment": 2,
+  "finished_at": "2026-12-31T02:31:16",
+  "num_stocks": 30,
+  "num_selected": 18,
+  "method": "Genetic algorithm",
+  "runs": [
+    {
+      "seed": 1,
+      "best_energy": -14713.93103689506,
+      "best_objective": 2.389079648153711,
+      "seconds": 0.20858550001867115,
+      "stocks": "ABBV ABT CAT CVX GE GS IBM JNJ LLY LMT LOW MCD MRK NEE PFE UNH WFC XOM"
+    },
+    {
+      "seed": 2,
+      "best_energy": -14713.93103689506,
+      "best_objective": 2.389079648153711,
+      "seconds": 0.17582289990969002,
+      "stocks": "ABBV ABT CAT CVX GE GS IBM JNJ LLY LMT LOW MCD MRK NEE PFE UNH WFC XOM"
+    },
+    {
+      "seed": 3,
+      "best_energy": -14713.93103689506,
+      "best_objective": 2.389079648153711,
+      "seconds": 0.16820279997773468,
+      "stocks": "ABBV ABT CAT CVX GE GS IBM JNJ LLY LMT LOW MCD MRK NEE PFE UNH WFC XOM"
+    },
+    {
+      "seed": 4,
+      "best_energy": -14713.93103689506,
+      "best_objective": 2.389079648153711,
+      "seconds": 0.18926740007009357,
+      "stocks": "ABBV ABT CAT CVX GE GS IBM JNJ LLY LMT LOW MCD MRK NEE PFE UNH WFC XOM"
+    },
+    {
+      "seed": 5,
+      "best_energy": -14713.93103689506,
+      "best_objective": 2.389079648153711,
+      "seconds": 0.16338949999772012,
+      "stocks": "ABBV ABT CAT CVX GE GS IBM JNJ LLY LMT LOW MCD MRK NEE PFE UNH WFC XOM"
+    },
+    {
+      "seed": 6,
+      "best_energy": -14713.93103689506,
+      "best_objective": 2.389079648153711,
+      "seconds": 0.19820649991743267,
+      "stocks": "ABBV ABT CAT CVX GE GS IBM JNJ LLY LMT LOW MCD MRK NEE PFE UNH WFC XOM"
+    },
+    {
+      "seed": 7,
+      "best_energy": -14713.93103689506,
+      "best_objective": 2.389079648153711,
+      "seconds": 0.23915110004600137,
+      "stocks": "ABBV ABT CAT CVX GE GS IBM JNJ LLY LMT LOW MCD MRK NEE PFE UNH WFC XOM"
+    },
+    {
+      "seed": 8,
+      "best_energy": -14713.93103689506,
+      "best_objective": 2.389079648153711,
+      "seconds": 0.22356369998306036,
+      "stocks": "ABBV ABT CAT CVX GE GS IBM JNJ LLY LMT LOW MCD MRK NEE PFE UNH WFC XOM"
+    },
+    {
+      "seed": 9,
+      "best_energy": -14713.93103689506,
+      "best_objective": 2.389079648153711,
+      "seconds": 0.3076806999742985,
+      "stocks": "ABBV ABT CAT CVX GE GS IBM JNJ LLY LMT LOW MCD MRK NEE PFE UNH WFC XOM"
+    },
+    {
+      "seed": 10,
+      "best_energy": -14713.93103689506,
+      "best_objective": 2.389079648153711,
+      "seconds": 0.20983399997930974,
+      "stocks": "ABBV ABT CAT CVX GE GS IBM JNJ LLY LMT LOW MCD MRK NEE PFE UNH WFC XOM"
+    }
+  ]
+}

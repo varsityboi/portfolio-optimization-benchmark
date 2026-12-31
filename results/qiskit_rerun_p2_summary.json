@@ -1,0 +1,3454 @@
+{
+  "experiments": [
+    {
+      "finished_at": "2026-12-30T23:30:59",
+      "optimizer": "COBYLA",
+      "num_stocks": 25,
+      "num_selected": 15,
+      "depth": 2,
+      "shots": 4096,
+      "gammas_scaled": [
+        0.1571551134799075,
+        0.6649116157862472
+      ],
+      "gammas": [
+        0.0012673624956624848,
+        0.005362116612804787
+      ],
+      "betas": [
+        -0.2633221804900843,
+        -0.06943863673614527
+      ],
+      "optimal_objective": 2.602833042246857,
+      "runs": [
+        {
+          "seed": 42,
+          "best_feasible_energy": -11163.729682401567,
+          "best_feasible_objective": 3.330655625622967,
+          "difference": 0.7278225833761098,
+          "found_optimum": false,
+          "feasible_percent": 53.2958984375,
+          "feasible_shots": 2183,
+          "simulation_seconds": 17.692662800021935,
+          "best_feasible_stocks": "AAPL BAC CSCO GOOGL HD JPM KO MA META MSFT NFLX ORCL PEP PG WMT"
+        },
+        {
+          "seed": 43,
+          "best_feasible_energy": -11163.921351719086,
+          "best_feasible_objective": 3.138986308103995,
+          "difference": 0.5361532658571377,
+          "found_optimum": false,
+          "feasible_percent": 53.564453125,
+          "feasible_shots": 2194,
+          "simulation_seconds": 18.174379700038116,
+          "best_feasible_stocks": "BAC COST CSCO GOOGL HD JPM KO MA META MSFT NFLX PEP PG V WMT"
+        },
+        {
+          "seed": 44,
+          "best_feasible_energy": -11163.6659375481,
+          "best_feasible_objective": 3.394400479090109,
+          "difference": 0.7915674368432519,
+          "found_optimum": false,
+          "feasible_percent": 53.2958984375,
+          "feasible_shots": 2183,
+          "simulation_seconds": 19.71607500000391,
+          "best_feasible_stocks": "BAC COST CRM CSCO GOOGL HD KO MA NFLX NVDA ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 45,
+          "best_feasible_energy": -11163.797859618433,
+          "best_feasible_objective": 3.2624784087565786,
+          "difference": 0.6596453665097215,
+          "found_optimum": false,
+          "feasible_percent": 53.466796875,
+          "feasible_shots": 2190,
+          "simulation_seconds": 17.98311560001457,
+          "best_feasible_stocks": "BAC CSCO GOOGL HD INTC JPM KO MA MSFT NFLX ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 46,
+          "best_feasible_energy": -11164.077804425318,
+          "best_feasible_objective": 2.9825336018711823,
+          "difference": 0.37970055962432525,
+          "found_optimum": false,
+          "feasible_percent": 53.1494140625,
+          "feasible_shots": 2177,
+          "simulation_seconds": 20.31897120003123,
+          "best_feasible_stocks": "AMZN BAC COST CSCO GOOGL HD JPM KO MA NFLX ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 47,
+          "best_feasible_energy": -11163.774492521661,
+          "best_feasible_objective": 3.285845505528414,
+          "difference": 0.6830124632815568,
+          "found_optimum": false,
+          "feasible_percent": 54.150390625,
+          "feasible_shots": 2218,
+          "simulation_seconds": 17.154950800002553,
+          "best_feasible_stocks": "AAPL ADBE COST CSCO GOOGL HD JPM KO MSFT NFLX ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 48,
+          "best_feasible_energy": -11163.657130330434,
+          "best_feasible_objective": 3.4032076967559988,
+          "difference": 0.8003746545091417,
+          "found_optimum": false,
+          "feasible_percent": 54.4921875,
+          "feasible_shots": 2232,
+          "simulation_seconds": 17.328956299985293,
+          "best_feasible_stocks": "BAC CSCO GOOGL HD INTC JPM KO MA META MSFT ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 49,
+          "best_feasible_energy": -11163.648091667643,
+          "best_feasible_objective": 3.4122463595467707,
+          "difference": 0.8094133172999136,
+          "found_optimum": false,
+          "feasible_percent": 52.8076171875,
+          "feasible_shots": 2163,
+          "simulation_seconds": 18.26000110001769,
+          "best_feasible_stocks": "ADBE BAC COST CSCO GOOGL JPM KO MA NFLX NVDA ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 50,
+          "best_feasible_energy": -11163.480923177252,
+          "best_feasible_objective": 3.579414849937166,
+          "difference": 0.9765818076903088,
+          "found_optimum": false,
+          "feasible_percent": 54.58984375,
+          "feasible_shots": 2236,
+          "simulation_seconds": 18.62472780002281,
+          "best_feasible_stocks": "AMZN BAC COST CRM GOOGL HD JPM KO MA MSFT NVDA ORCL PEP PG WMT"
+        },
+        {
+          "seed": 51,
+          "best_feasible_energy": -11164.133316917232,
+          "best_feasible_objective": 2.9270211099574226,
+          "difference": 0.3241880677105655,
+          "found_optimum": false,
+          "feasible_percent": 53.2958984375,
+          "feasible_shots": 2183,
+          "simulation_seconds": 17.3252031999873,
+          "best_feasible_stocks": "AAPL BAC CSCO GOOGL HD JPM KO MA MSFT NFLX ORCL PEP PG V WMT"
+        }
+      ],
+      "statistics": {
+        "mean": 3.2716789945170603,
+        "std": 0.202919237203476,
+        "best": 2.9270211099574226,
+        "worst": 3.579414849937166,
+        "valid_percent": 53.61083984375,
+        "seconds": 18.25790435001254,
+        "found_optimum": 0
+      }
+    },
+    {
+      "finished_at": "2026-12-30T23:34:03",
+      "optimizer": "COBYLA",
+      "num_stocks": 25,
+      "num_selected": 15,
+      "depth": 2,
+      "shots": 10000,
+      "gammas_scaled": [
+        0.1571551134799075,
+        0.6649116157862472
+      ],
+      "gammas": [
+        0.0012673624956624848,
+        0.005362116612804787
+      ],
+      "betas": [
+        -0.2633221804900843,
+        -0.06943863673614527
+      ],
+      "optimal_objective": 2.602833042246857,
+      "runs": [
+        {
+          "seed": 42,
+          "best_feasible_energy": -11163.958976341597,
+          "best_feasible_objective": 3.1013616855925648,
+          "difference": 0.4985286433457077,
+          "found_optimum": false,
+          "feasible_percent": 53.02,
+          "feasible_shots": 5302,
+          "simulation_seconds": 17.200198200007435,
+          "best_feasible_stocks": "AAPL BAC COST DIS GOOGL HD JPM KO MSFT NVDA ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 43,
+          "best_feasible_energy": -11163.933282275433,
+          "best_feasible_objective": 3.1270557517564157,
+          "difference": 0.5242227095095586,
+          "found_optimum": false,
+          "feasible_percent": 53.81,
+          "feasible_shots": 5381,
+          "simulation_seconds": 19.78195609996328,
+          "best_feasible_stocks": "AAPL ADBE BAC COST CSCO GOOGL HD JPM KO NFLX ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 44,
+          "best_feasible_energy": -11164.22254695771,
+          "best_feasible_objective": 2.837791069479863,
+          "difference": 0.23495802723300585,
+          "found_optimum": false,
+          "feasible_percent": 53.169999999999995,
+          "feasible_shots": 5317,
+          "simulation_seconds": 18.367011599999387,
+          "best_feasible_stocks": "AAPL BAC COST CSCO GOOGL HD JPM KO MA MSFT NVDA ORCL PEP PG WMT"
+        },
+        {
+          "seed": 45,
+          "best_feasible_energy": -11163.838665075311,
+          "best_feasible_objective": 3.221672951878645,
+          "difference": 0.618839909631788,
+          "found_optimum": false,
+          "feasible_percent": 53.21,
+          "feasible_shots": 5321,
+          "simulation_seconds": 17.692487699969206,
+          "best_feasible_stocks": "BAC COST CSCO GOOGL HD JPM KO META NFLX NVDA ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 46,
+          "best_feasible_energy": -11164.077804425318,
+          "best_feasible_objective": 2.9825336018711823,
+          "difference": 0.37970055962432525,
+          "found_optimum": false,
+          "feasible_percent": 52.900000000000006,
+          "feasible_shots": 5290,
+          "simulation_seconds": 17.6142908000038,
+          "best_feasible_stocks": "AMZN BAC COST CSCO GOOGL HD JPM KO MA NFLX ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 47,
+          "best_feasible_energy": -11163.795111472737,
+          "best_feasible_objective": 3.2652265544529655,
+          "difference": 0.6623935122061084,
+          "found_optimum": false,
+          "feasible_percent": 54.120000000000005,
+          "feasible_shots": 5412,
+          "simulation_seconds": 17.751749899995048,
+          "best_feasible_stocks": "BAC COST CRM CSCO GOOGL HD JPM KO MA NFLX NVDA PEP PG V WMT"
+        },
+        {
+          "seed": 48,
+          "best_feasible_energy": -11163.657130330434,
+          "best_feasible_objective": 3.4032076967559988,
+          "difference": 0.8003746545091417,
+          "found_optimum": false,
+          "feasible_percent": 53.32,
+          "feasible_shots": 5332,
+          "simulation_seconds": 18.372323799994774,
+          "best_feasible_stocks": "BAC CSCO GOOGL HD INTC JPM KO MA META MSFT ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 49,
+          "best_feasible_energy": -11163.835554220312,
+          "best_feasible_objective": 3.2247838068778947,
+          "difference": 0.6219507646310376,
+          "found_optimum": false,
+          "feasible_percent": 52.43,
+          "feasible_shots": 5243,
+          "simulation_seconds": 19.72208750003483,
+          "best_feasible_stocks": "AAPL BAC COST CRM HD JPM KO MA MSFT NFLX ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 50,
+          "best_feasible_energy": -11163.72483005542,
+          "best_feasible_objective": 3.3355079717694025,
+          "difference": 0.7326749295225454,
+          "found_optimum": false,
+          "feasible_percent": 53.86,
+          "feasible_shots": 5386,
+          "simulation_seconds": 18.096679999958724,
+          "best_feasible_stocks": "COST CRM CSCO DIS GOOGL HD JPM KO MA META ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 51,
+          "best_feasible_energy": -11164.133316917232,
+          "best_feasible_objective": 2.9270211099574226,
+          "difference": 0.3241880677105655,
+          "found_optimum": false,
+          "feasible_percent": 53.81,
+          "feasible_shots": 5381,
+          "simulation_seconds": 17.910352499980945,
+          "best_feasible_stocks": "AAPL BAC CSCO GOOGL HD JPM KO MA MSFT NFLX ORCL PEP PG V WMT"
+        }
+      ],
+      "statistics": {
+        "mean": 3.1426162200392356,
+        "std": 0.18261071291255476,
+        "best": 2.837791069479863,
+        "worst": 3.4032076967559988,
+        "valid_percent": 53.36500000000001,
+        "seconds": 18.25091380999074,
+        "found_optimum": 0
+      }
+    },
+    {
+      "finished_at": "2026-12-30T23:37:11",
+      "optimizer": "COBYLA",
+      "num_stocks": 25,
+      "num_selected": 15,
+      "depth": 2,
+      "shots": 15000,
+      "gammas_scaled": [
+        0.1571551134799075,
+        0.6649116157862472
+      ],
+      "gammas": [
+        0.0012673624956624848,
+        0.005362116612804787
+      ],
+      "betas": [
+        -0.2633221804900843,
+        -0.06943863673614527
+      ],
+      "optimal_objective": 2.602833042246857,
+      "runs": [
+        {
+          "seed": 42,
+          "best_feasible_energy": -11164.116939627354,
+          "best_feasible_objective": 2.9433983998351323,
+          "difference": 0.3405653575882752,
+          "found_optimum": false,
+          "feasible_percent": 53.25333333333333,
+          "feasible_shots": 7988,
+          "simulation_seconds": 18.17010950000258,
+          "best_feasible_stocks": "BAC COST CSCO DIS GOOGL HD JPM KO MA MSFT NVDA ORCL PEP PG WMT"
+        },
+        {
+          "seed": 43,
+          "best_feasible_energy": -11163.933282275433,
+          "best_feasible_objective": 3.1270557517564157,
+          "difference": 0.5242227095095586,
+          "found_optimum": false,
+          "feasible_percent": 53.18666666666667,
+          "feasible_shots": 7978,
+          "simulation_seconds": 18.913675699965097,
+          "best_feasible_stocks": "AAPL ADBE BAC COST CSCO GOOGL HD JPM KO NFLX ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 44,
+          "best_feasible_energy": -11164.22254695771,
+          "best_feasible_objective": 2.837791069479863,
+          "difference": 0.23495802723300585,
+          "found_optimum": false,
+          "feasible_percent": 53.06666666666666,
+          "feasible_shots": 7960,
+          "simulation_seconds": 18.272167299990542,
+          "best_feasible_stocks": "AAPL BAC COST CSCO GOOGL HD JPM KO MA MSFT NVDA ORCL PEP PG WMT"
+        },
+        {
+          "seed": 45,
+          "best_feasible_energy": -11163.918586894284,
+          "best_feasible_objective": 3.1417511329054832,
+          "difference": 0.5389180906586262,
+          "found_optimum": false,
+          "feasible_percent": 53.43333333333333,
+          "feasible_shots": 8015,
+          "simulation_seconds": 18.285702800028957,
+          "best_feasible_stocks": "AMZN BAC COST CSCO HD JPM KO MA META MSFT ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 46,
+          "best_feasible_energy": -11164.077804425318,
+          "best_feasible_objective": 2.9825336018711823,
+          "difference": 0.37970055962432525,
+          "found_optimum": false,
+          "feasible_percent": 53.13333333333333,
+          "feasible_shots": 7970,
+          "simulation_seconds": 17.901535200013313,
+          "best_feasible_stocks": "AMZN BAC COST CSCO GOOGL HD JPM KO MA NFLX ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 47,
+          "best_feasible_energy": -11163.869251811579,
+          "best_feasible_objective": 3.1910862156109943,
+          "difference": 0.5882531733641372,
+          "found_optimum": false,
+          "feasible_percent": 54.14,
+          "feasible_shots": 8121,
+          "simulation_seconds": 18.01224180002464,
+          "best_feasible_stocks": "AAPL BAC CSCO DIS GOOGL HD JPM KO MA NFLX ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 48,
+          "best_feasible_energy": -11163.666441134304,
+          "best_feasible_objective": 3.3938968928850954,
+          "difference": 0.7910638506382384,
+          "found_optimum": false,
+          "feasible_percent": 53.53333333333333,
+          "feasible_shots": 8030,
+          "simulation_seconds": 18.861883800011128,
+          "best_feasible_stocks": "AAPL BAC CSCO HD INTC JPM KO MA MSFT NFLX ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 49,
+          "best_feasible_energy": -11163.835554220312,
+          "best_feasible_objective": 3.2247838068778947,
+          "difference": 0.6219507646310376,
+          "found_optimum": false,
+          "feasible_percent": 52.7,
+          "feasible_shots": 7905,
+          "simulation_seconds": 17.29092880000826,
+          "best_feasible_stocks": "AAPL BAC COST CRM HD JPM KO MA MSFT NFLX ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 50,
+          "best_feasible_energy": -11163.750125094926,
+          "best_feasible_objective": 3.310212932263312,
+          "difference": 0.7073798900164547,
+          "found_optimum": false,
+          "feasible_percent": 53.559999999999995,
+          "feasible_shots": 8034,
+          "simulation_seconds": 19.24155500001507,
+          "best_feasible_stocks": "BAC COST CRM CSCO DIS GOOGL HD JPM KO MA META ORCL PEP PG WMT"
+        },
+        {
+          "seed": 51,
+          "best_feasible_energy": -11164.133316917232,
+          "best_feasible_objective": 2.9270211099574226,
+          "difference": 0.3241880677105655,
+          "found_optimum": false,
+          "feasible_percent": 54.04,
+          "feasible_shots": 8106,
+          "simulation_seconds": 18.95624269999098,
+          "best_feasible_stocks": "AAPL BAC CSCO GOOGL HD JPM KO MA MSFT NFLX ORCL PEP PG V WMT"
+        }
+      ],
+      "statistics": {
+        "mean": 3.1079530913442794,
+        "std": 0.18051557253927736,
+        "best": 2.837791069479863,
+        "worst": 3.3938968928850954,
+        "valid_percent": 53.404666666666664,
+        "seconds": 18.390604260005055,
+        "found_optimum": 0
+      }
+    },
+    {
+      "finished_at": "2026-12-30T23:40:21",
+      "optimizer": "COBYLA",
+      "num_stocks": 25,
+      "num_selected": 15,
+      "depth": 2,
+      "shots": 20000,
+      "gammas_scaled": [
+        0.1571551134799075,
+        0.6649116157862472
+      ],
+      "gammas": [
+        0.0012673624956624848,
+        0.005362116612804787
+      ],
+      "betas": [
+        -0.2633221804900843,
+        -0.06943863673614527
+      ],
+      "optimal_objective": 2.602833042246857,
+      "runs": [
+        {
+          "seed": 42,
+          "best_feasible_energy": -11164.116939627354,
+          "best_feasible_objective": 2.9433983998351323,
+          "difference": 0.3405653575882752,
+          "found_optimum": false,
+          "feasible_percent": 53.235,
+          "feasible_shots": 10647,
+          "simulation_seconds": 17.18588369997451,
+          "best_feasible_stocks": "BAC COST CSCO DIS GOOGL HD JPM KO MA MSFT NVDA ORCL PEP PG WMT"
+        },
+        {
+          "seed": 43,
+          "best_feasible_energy": -11163.933282275433,
+          "best_feasible_objective": 3.1270557517564157,
+          "difference": 0.5242227095095586,
+          "found_optimum": false,
+          "feasible_percent": 53.36,
+          "feasible_shots": 10672,
+          "simulation_seconds": 16.791250000009313,
+          "best_feasible_stocks": "AAPL ADBE BAC COST CSCO GOOGL HD JPM KO NFLX ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 44,
+          "best_feasible_energy": -11164.22254695771,
+          "best_feasible_objective": 2.837791069479863,
+          "difference": 0.23495802723300585,
+          "found_optimum": false,
+          "feasible_percent": 53.03,
+          "feasible_shots": 10606,
+          "simulation_seconds": 16.3205719999969,
+          "best_feasible_stocks": "AAPL BAC COST CSCO GOOGL HD JPM KO MA MSFT NVDA ORCL PEP PG WMT"
+        },
+        {
+          "seed": 45,
+          "best_feasible_energy": -11163.918586894284,
+          "best_feasible_objective": 3.1417511329054832,
+          "difference": 0.5389180906586262,
+          "found_optimum": false,
+          "feasible_percent": 53.239999999999995,
+          "feasible_shots": 10648,
+          "simulation_seconds": 20.507898100011516,
+          "best_feasible_stocks": "AMZN BAC COST CSCO HD JPM KO MA META MSFT ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 46,
+          "best_feasible_energy": -11164.077804425318,
+          "best_feasible_objective": 2.9825336018711823,
+          "difference": 0.37970055962432525,
+          "found_optimum": false,
+          "feasible_percent": 53.095000000000006,
+          "feasible_shots": 10619,
+          "simulation_seconds": 21.016553499968722,
+          "best_feasible_stocks": "AMZN BAC COST CSCO GOOGL HD JPM KO MA NFLX ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 47,
+          "best_feasible_energy": -11163.869251811579,
+          "best_feasible_objective": 3.1910862156109943,
+          "difference": 0.5882531733641372,
+          "found_optimum": false,
+          "feasible_percent": 54.37499999999999,
+          "feasible_shots": 10875,
+          "simulation_seconds": 22.34727369999746,
+          "best_feasible_stocks": "AAPL BAC CSCO DIS GOOGL HD JPM KO MA NFLX ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 48,
+          "best_feasible_energy": -11163.666441134304,
+          "best_feasible_objective": 3.3938968928850954,
+          "difference": 0.7910638506382384,
+          "found_optimum": false,
+          "feasible_percent": 53.73,
+          "feasible_shots": 10746,
+          "simulation_seconds": 16.350968100014143,
+          "best_feasible_stocks": "AAPL BAC CSCO HD INTC JPM KO MA MSFT NFLX ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 49,
+          "best_feasible_energy": -11163.835554220312,
+          "best_feasible_objective": 3.2247838068778947,
+          "difference": 0.6219507646310376,
+          "found_optimum": false,
+          "feasible_percent": 52.480000000000004,
+          "feasible_shots": 10496,
+          "simulation_seconds": 16.787583699973766,
+          "best_feasible_stocks": "AAPL BAC COST CRM HD JPM KO MA MSFT NFLX ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 50,
+          "best_feasible_energy": -11163.750125094926,
+          "best_feasible_objective": 3.310212932263312,
+          "difference": 0.7073798900164547,
+          "found_optimum": false,
+          "feasible_percent": 53.36,
+          "feasible_shots": 10672,
+          "simulation_seconds": 20.07497970003169,
+          "best_feasible_stocks": "BAC COST CRM CSCO DIS GOOGL HD JPM KO MA META ORCL PEP PG WMT"
+        },
+        {
+          "seed": 51,
+          "best_feasible_energy": -11164.133316917232,
+          "best_feasible_objective": 2.9270211099574226,
+          "difference": 0.3241880677105655,
+          "found_optimum": false,
+          "feasible_percent": 54.04,
+          "feasible_shots": 10808,
+          "simulation_seconds": 19.263065800012555,
+          "best_feasible_stocks": "AAPL BAC CSCO GOOGL HD JPM KO MA MSFT NFLX ORCL PEP PG V WMT"
+        }
+      ],
+      "statistics": {
+        "mean": 3.1079530913442794,
+        "std": 0.18051557253927736,
+        "best": 2.837791069479863,
+        "worst": 3.3938968928850954,
+        "valid_percent": 53.39450000000001,
+        "seconds": 18.66460282999906,
+        "found_optimum": 0
+      }
+    },
+    {
+      "finished_at": "2026-12-30T23:43:46",
+      "optimizer": "COBYLA",
+      "num_stocks": 25,
+      "num_selected": 15,
+      "depth": 2,
+      "shots": 30000,
+      "gammas_scaled": [
+        0.1571551134799075,
+        0.6649116157862472
+      ],
+      "gammas": [
+        0.0012673624956624848,
+        0.005362116612804787
+      ],
+      "betas": [
+        -0.2633221804900843,
+        -0.06943863673614527
+      ],
+      "optimal_objective": 2.602833042246857,
+      "runs": [
+        {
+          "seed": 42,
+          "best_feasible_energy": -11164.116939627354,
+          "best_feasible_objective": 2.9433983998351323,
+          "difference": 0.3405653575882752,
+          "found_optimum": false,
+          "feasible_percent": 53.31,
+          "feasible_shots": 15993,
+          "simulation_seconds": 18.80434489995241,
+          "best_feasible_stocks": "BAC COST CSCO DIS GOOGL HD JPM KO MA MSFT NVDA ORCL PEP PG WMT"
+        },
+        {
+          "seed": 43,
+          "best_feasible_energy": -11163.933282275433,
+          "best_feasible_objective": 3.1270557517564157,
+          "difference": 0.5242227095095586,
+          "found_optimum": false,
+          "feasible_percent": 53.236666666666665,
+          "feasible_shots": 15971,
+          "simulation_seconds": 20.04869269998744,
+          "best_feasible_stocks": "AAPL ADBE BAC COST CSCO GOOGL HD JPM KO NFLX ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 44,
+          "best_feasible_energy": -11164.22254695771,
+          "best_feasible_objective": 2.837791069479863,
+          "difference": 0.23495802723300585,
+          "found_optimum": false,
+          "feasible_percent": 53.236666666666665,
+          "feasible_shots": 15971,
+          "simulation_seconds": 18.908505199942738,
+          "best_feasible_stocks": "AAPL BAC COST CSCO GOOGL HD JPM KO MA MSFT NVDA ORCL PEP PG WMT"
+        },
+        {
+          "seed": 45,
+          "best_feasible_energy": -11163.918586894284,
+          "best_feasible_objective": 3.1417511329054832,
+          "difference": 0.5389180906586262,
+          "found_optimum": false,
+          "feasible_percent": 53.303333333333335,
+          "feasible_shots": 15991,
+          "simulation_seconds": 19.16035240003839,
+          "best_feasible_stocks": "AMZN BAC COST CSCO HD JPM KO MA META MSFT ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 46,
+          "best_feasible_energy": -11164.077804425318,
+          "best_feasible_objective": 2.9825336018711823,
+          "difference": 0.37970055962432525,
+          "found_optimum": false,
+          "feasible_percent": 52.75,
+          "feasible_shots": 15825,
+          "simulation_seconds": 17.989615399972536,
+          "best_feasible_stocks": "AMZN BAC COST CSCO GOOGL HD JPM KO MA NFLX ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 47,
+          "best_feasible_energy": -11163.869251811579,
+          "best_feasible_objective": 3.1910862156109943,
+          "difference": 0.5882531733641372,
+          "found_optimum": false,
+          "feasible_percent": 53.99666666666667,
+          "feasible_shots": 16199,
+          "simulation_seconds": 17.71249770000577,
+          "best_feasible_stocks": "AAPL BAC CSCO DIS GOOGL HD JPM KO MA NFLX ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 48,
+          "best_feasible_energy": -11164.121754243224,
+          "best_feasible_objective": 2.9385837839654414,
+          "difference": 0.3357507417185843,
+          "found_optimum": false,
+          "feasible_percent": 53.53666666666667,
+          "feasible_shots": 16061,
+          "simulation_seconds": 18.026425799995195,
+          "best_feasible_stocks": "AAPL COST CRM CSCO GOOGL HD JPM KO MA MSFT ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 49,
+          "best_feasible_energy": -11163.973989928048,
+          "best_feasible_objective": 3.086348099141105,
+          "difference": 0.4835150568942481,
+          "found_optimum": false,
+          "feasible_percent": 52.57333333333334,
+          "feasible_shots": 15772,
+          "simulation_seconds": 23.029101799998898,
+          "best_feasible_stocks": "BAC COST CSCO GOOGL HD INTC JPM KO MA NFLX ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 50,
+          "best_feasible_energy": -11164.09280658472,
+          "best_feasible_objective": 2.967531442469408,
+          "difference": 0.36469840022255084,
+          "found_optimum": false,
+          "feasible_percent": 53.71333333333334,
+          "feasible_shots": 16114,
+          "simulation_seconds": 21.92196150001837,
+          "best_feasible_stocks": "AAPL BAC COST CSCO DIS GOOGL HD JPM KO MA MSFT PEP PG V WMT"
+        },
+        {
+          "seed": 51,
+          "best_feasible_energy": -11164.133316917232,
+          "best_feasible_objective": 2.9270211099574226,
+          "difference": 0.3241880677105655,
+          "found_optimum": false,
+          "feasible_percent": 53.75333333333333,
+          "feasible_shots": 16126,
+          "simulation_seconds": 21.89041290001478,
+          "best_feasible_stocks": "AAPL BAC CSCO GOOGL HD JPM KO MA MSFT NFLX ORCL PEP PG V WMT"
+        }
+      ],
+      "statistics": {
+        "mean": 3.014310060699245,
+        "std": 0.11456746481212662,
+        "best": 2.837791069479863,
+        "worst": 3.1910862156109943,
+        "valid_percent": 53.340999999999994,
+        "seconds": 19.74919102999265,
+        "found_optimum": 0
+      }
+    },
+    {
+      "finished_at": "2026-12-30T23:47:17",
+      "optimizer": "COBYLA",
+      "num_stocks": 25,
+      "num_selected": 15,
+      "depth": 2,
+      "shots": 50000,
+      "gammas_scaled": [
+        0.1571551134799075,
+        0.6649116157862472
+      ],
+      "gammas": [
+        0.0012673624956624848,
+        0.005362116612804787
+      ],
+      "betas": [
+        -0.2633221804900843,
+        -0.06943863673614527
+      ],
+      "optimal_objective": 2.602833042246857,
+      "runs": [
+        {
+          "seed": 42,
+          "best_feasible_energy": -11164.116939627354,
+          "best_feasible_objective": 2.9433983998351323,
+          "difference": 0.3405653575882752,
+          "found_optimum": false,
+          "feasible_percent": 53.498000000000005,
+          "feasible_shots": 26749,
+          "simulation_seconds": 21.880756999948062,
+          "best_feasible_stocks": "BAC COST CSCO DIS GOOGL HD JPM KO MA MSFT NVDA ORCL PEP PG WMT"
+        },
+        {
+          "seed": 43,
+          "best_feasible_energy": -11164.006660801459,
+          "best_feasible_objective": 3.0536772257310076,
+          "difference": 0.45084418348415056,
+          "found_optimum": false,
+          "feasible_percent": 53.32,
+          "feasible_shots": 26660,
+          "simulation_seconds": 21.310411899990868,
+          "best_feasible_stocks": "AAPL ADBE BAC COST CSCO HD JPM KO MA MSFT ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 44,
+          "best_feasible_energy": -11164.22254695771,
+          "best_feasible_objective": 2.837791069479863,
+          "difference": 0.23495802723300585,
+          "found_optimum": false,
+          "feasible_percent": 53.31399999999999,
+          "feasible_shots": 26657,
+          "simulation_seconds": 19.968938300036825,
+          "best_feasible_stocks": "AAPL BAC COST CSCO GOOGL HD JPM KO MA MSFT NVDA ORCL PEP PG WMT"
+        },
+        {
+          "seed": 45,
+          "best_feasible_energy": -11163.97948851716,
+          "best_feasible_objective": 3.0808495100300206,
+          "difference": 0.47801646778316353,
+          "found_optimum": false,
+          "feasible_percent": 53.39,
+          "feasible_shots": 26695,
+          "simulation_seconds": 20.432538099994417,
+          "best_feasible_stocks": "BAC COST CRM CSCO DIS HD JPM KO MA MSFT ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 46,
+          "best_feasible_energy": -11164.077804425318,
+          "best_feasible_objective": 2.9825336018711823,
+          "difference": 0.37970055962432525,
+          "found_optimum": false,
+          "feasible_percent": 53.054,
+          "feasible_shots": 26527,
+          "simulation_seconds": 21.320586599991657,
+          "best_feasible_stocks": "AMZN BAC COST CSCO GOOGL HD JPM KO MA NFLX ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 47,
+          "best_feasible_energy": -11163.869251811579,
+          "best_feasible_objective": 3.1910862156109943,
+          "difference": 0.5882531733641372,
+          "found_optimum": false,
+          "feasible_percent": 53.652,
+          "feasible_shots": 26826,
+          "simulation_seconds": 19.295966000005137,
+          "best_feasible_stocks": "AAPL BAC CSCO DIS GOOGL HD JPM KO MA NFLX ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 48,
+          "best_feasible_energy": -11164.121754243224,
+          "best_feasible_objective": 2.9385837839654414,
+          "difference": 0.3357507417185843,
+          "found_optimum": false,
+          "feasible_percent": 53.446000000000005,
+          "feasible_shots": 26723,
+          "simulation_seconds": 17.924766000011005,
+          "best_feasible_stocks": "AAPL COST CRM CSCO GOOGL HD JPM KO MA MSFT ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 49,
+          "best_feasible_energy": -11163.973989928048,
+          "best_feasible_objective": 3.086348099141105,
+          "difference": 0.4835150568942481,
+          "found_optimum": false,
+          "feasible_percent": 53.112,
+          "feasible_shots": 26556,
+          "simulation_seconds": 19.15078149997862,
+          "best_feasible_stocks": "BAC COST CSCO GOOGL HD INTC JPM KO MA NFLX ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 50,
+          "best_feasible_energy": -11164.09280658472,
+          "best_feasible_objective": 2.967531442469408,
+          "difference": 0.36469840022255084,
+          "found_optimum": false,
+          "feasible_percent": 53.552,
+          "feasible_shots": 26776,
+          "simulation_seconds": 19.442399399995338,
+          "best_feasible_stocks": "AAPL BAC COST CSCO DIS GOOGL HD JPM KO MA MSFT PEP PG V WMT"
+        },
+        {
+          "seed": 51,
+          "best_feasible_energy": -11164.133316917232,
+          "best_feasible_objective": 2.9270211099574226,
+          "difference": 0.3241880677105655,
+          "found_optimum": false,
+          "feasible_percent": 53.398,
+          "feasible_shots": 26699,
+          "simulation_seconds": 19.762742599996272,
+          "best_feasible_stocks": "AAPL BAC CSCO GOOGL HD JPM KO MA MSFT NFLX ORCL PEP PG V WMT"
+        }
+      ],
+      "statistics": {
+        "mean": 3.0008820458091576,
+        "std": 0.10184556629484721,
+        "best": 2.837791069479863,
+        "worst": 3.1910862156109943,
+        "valid_percent": 53.373599999999996,
+        "seconds": 20.04898873999482,
+        "found_optimum": 0
+      }
+    },
+    {
+      "finished_at": "2026-12-30T23:50:30",
+      "optimizer": "Powell",
+      "num_stocks": 25,
+      "num_selected": 15,
+      "depth": 2,
+      "shots": 4096,
+      "gammas_scaled": [
+        0.18851888074642184,
+        0.9725771465855879
+      ],
+      "gammas": [
+        0.0015202926197678578,
+        0.007843256082651105
+      ],
+      "betas": [
+        -0.2593501360604215,
+        -0.0549707466954649
+      ],
+      "optimal_objective": 2.602833042246857,
+      "runs": [
+        {
+          "seed": 42,
+          "best_feasible_energy": -11163.88399817655,
+          "best_feasible_objective": 3.176339850639124,
+          "difference": 0.573506808392267,
+          "found_optimum": false,
+          "feasible_percent": 58.4228515625,
+          "feasible_shots": 2393,
+          "simulation_seconds": 18.19852279999759,
+          "best_feasible_stocks": "AAPL BAC COST CSCO GOOGL HD JPM KO MA MSFT NVDA ORCL PEP V WMT"
+        },
+        {
+          "seed": 43,
+          "best_feasible_energy": -11163.632771227796,
+          "best_feasible_objective": 3.4275667993933894,
+          "difference": 0.8247337571465323,
+          "found_optimum": false,
+          "feasible_percent": 57.568359375,
+          "feasible_shots": 2358,
+          "simulation_seconds": 19.094955199980177,
+          "best_feasible_stocks": "COST CRM CSCO HD JPM KO MA META MSFT NFLX ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 44,
+          "best_feasible_energy": -11163.601940779832,
+          "best_feasible_objective": 3.458397247357425,
+          "difference": 0.8555642051105679,
+          "found_optimum": false,
+          "feasible_percent": 59.716796875,
+          "feasible_shots": 2446,
+          "simulation_seconds": 18.919394899974577,
+          "best_feasible_stocks": "BAC CRM CSCO GOOGL HD JPM KO MA META NFLX ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 45,
+          "best_feasible_energy": -11163.83228416404,
+          "best_feasible_objective": 3.2280538631493982,
+          "difference": 0.6252208209025412,
+          "found_optimum": false,
+          "feasible_percent": 58.984375,
+          "feasible_shots": 2416,
+          "simulation_seconds": 17.624321900017094,
+          "best_feasible_stocks": "AAPL ADBE BAC COST CSCO HD JPM KO MA NFLX ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 46,
+          "best_feasible_energy": -11163.853052953731,
+          "best_feasible_objective": 3.207285073458479,
+          "difference": 0.6044520312116219,
+          "found_optimum": false,
+          "feasible_percent": 59.1064453125,
+          "feasible_shots": 2421,
+          "simulation_seconds": 17.966441299999133,
+          "best_feasible_stocks": "COST CSCO DIS GOOGL HD JPM KO MSFT NFLX NVDA ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 47,
+          "best_feasible_energy": -11163.715562928299,
+          "best_feasible_objective": 3.34477509889075,
+          "difference": 0.741942056643893,
+          "found_optimum": false,
+          "feasible_percent": 56.5673828125,
+          "feasible_shots": 2317,
+          "simulation_seconds": 18.368167399952654,
+          "best_feasible_stocks": "BAC COST CSCO GOOGL HD JPM KO MA MSFT NFLX NVDA ORCL PEP PG V"
+        },
+        {
+          "seed": 48,
+          "best_feasible_energy": -11164.044646353104,
+          "best_feasible_objective": 3.0156916740852466,
+          "difference": 0.41285863183838956,
+          "found_optimum": false,
+          "feasible_percent": 58.0810546875,
+          "feasible_shots": 2379,
+          "simulation_seconds": 18.301698399998713,
+          "best_feasible_stocks": "AMZN BAC COST CSCO GOOGL HD JPM KO MSFT NVDA ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 49,
+          "best_feasible_energy": -11163.586734895674,
+          "best_feasible_objective": 3.4736031315151195,
+          "difference": 0.8707700892682624,
+          "found_optimum": false,
+          "feasible_percent": 58.0078125,
+          "feasible_shots": 2376,
+          "simulation_seconds": 18.293346899969038,
+          "best_feasible_stocks": "AMD BAC COST CSCO GOOGL HD INTC JPM KO MA ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 50,
+          "best_feasible_energy": -11163.658924051513,
+          "best_feasible_objective": 3.4014139756764052,
+          "difference": 0.7985809334295482,
+          "found_optimum": false,
+          "feasible_percent": 57.8125,
+          "feasible_shots": 2368,
+          "simulation_seconds": 22.15642770001432,
+          "best_feasible_stocks": "AAPL ADBE BAC COST CSCO GOOGL JPM KO MA MSFT NFLX PEP PG V WMT"
+        },
+        {
+          "seed": 51,
+          "best_feasible_energy": -11163.81972117559,
+          "best_feasible_objective": 3.240616851599043,
+          "difference": 0.6377838093521859,
+          "found_optimum": false,
+          "feasible_percent": 58.5693359375,
+          "feasible_shots": 2399,
+          "simulation_seconds": 22.24944859999232,
+          "best_feasible_stocks": "AAPL COST CSCO GOOGL HD INTC JPM KO MA NFLX ORCL PEP PG V WMT"
+        }
+      ],
+      "statistics": {
+        "mean": 3.297374356576438,
+        "std": 0.14800278026997082,
+        "best": 3.0156916740852466,
+        "worst": 3.4736031315151195,
+        "valid_percent": 58.28369140625,
+        "seconds": 19.11727250998956,
+        "found_optimum": 0
+      }
+    },
+    {
+      "finished_at": "2026-12-30T23:53:55",
+      "optimizer": "Powell",
+      "num_stocks": 25,
+      "num_selected": 15,
+      "depth": 2,
+      "shots": 10000,
+      "gammas_scaled": [
+        0.18851888074642184,
+        0.9725771465855879
+      ],
+      "gammas": [
+        0.0015202926197678578,
+        0.007843256082651105
+      ],
+      "betas": [
+        -0.2593501360604215,
+        -0.0549707466954649
+      ],
+      "optimal_objective": 2.602833042246857,
+      "runs": [
+        {
+          "seed": 42,
+          "best_feasible_energy": -11163.982582398294,
+          "best_feasible_objective": 3.0777556288958294,
+          "difference": 0.47492258664897236,
+          "found_optimum": false,
+          "feasible_percent": 58.41,
+          "feasible_shots": 5841,
+          "simulation_seconds": 20.344718900043517,
+          "best_feasible_stocks": "AAPL BAC COST CRM CSCO DIS HD JPM KO MSFT ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 43,
+          "best_feasible_energy": -11163.842176890093,
+          "best_feasible_objective": 3.2181611370961036,
+          "difference": 0.6153280948492466,
+          "found_optimum": false,
+          "feasible_percent": 58.19,
+          "feasible_shots": 5819,
+          "simulation_seconds": 23.737207299971487,
+          "best_feasible_stocks": "AMZN BAC COST CSCO GOOGL HD INTC JPM KO MA ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 44,
+          "best_feasible_energy": -11164.106337949823,
+          "best_feasible_objective": 2.9540000773668,
+          "difference": 0.35116703511994274,
+          "found_optimum": false,
+          "feasible_percent": 59.64,
+          "feasible_shots": 5964,
+          "simulation_seconds": 19.745435199991334,
+          "best_feasible_stocks": "BAC COST CRM CSCO GOOGL HD JPM KO MSFT NVDA ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 45,
+          "best_feasible_energy": -11163.89867065437,
+          "best_feasible_objective": 3.161667372820375,
+          "difference": 0.558834330573518,
+          "found_optimum": false,
+          "feasible_percent": 59.440000000000005,
+          "feasible_shots": 5944,
+          "simulation_seconds": 14.600949300045613,
+          "best_feasible_stocks": "AAPL BAC COST CSCO GOOGL HD JPM KO MA MSFT NVDA ORCL PG V WMT"
+        },
+        {
+          "seed": 46,
+          "best_feasible_energy": -11163.853052953731,
+          "best_feasible_objective": 3.207285073458479,
+          "difference": 0.6044520312116219,
+          "found_optimum": false,
+          "feasible_percent": 58.940000000000005,
+          "feasible_shots": 5894,
+          "simulation_seconds": 20.600342100020498,
+          "best_feasible_stocks": "COST CSCO DIS GOOGL HD JPM KO MSFT NFLX NVDA ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 47,
+          "best_feasible_energy": -11163.715562928299,
+          "best_feasible_objective": 3.34477509889075,
+          "difference": 0.741942056643893,
+          "found_optimum": false,
+          "feasible_percent": 57.53,
+          "feasible_shots": 5753,
+          "simulation_seconds": 20.370509699976537,
+          "best_feasible_stocks": "BAC COST CSCO GOOGL HD JPM KO MA MSFT NFLX NVDA ORCL PEP PG V"
+        },
+        {
+          "seed": 48,
+          "best_feasible_energy": -11164.044646353104,
+          "best_feasible_objective": 3.0156916740852466,
+          "difference": 0.41285863183838956,
+          "found_optimum": false,
+          "feasible_percent": 58.46,
+          "feasible_shots": 5846,
+          "simulation_seconds": 19.373912499984726,
+          "best_feasible_stocks": "AMZN BAC COST CSCO GOOGL HD JPM KO MSFT NVDA ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 49,
+          "best_feasible_energy": -11163.972772556037,
+          "best_feasible_objective": 3.0875654711526295,
+          "difference": 0.4847324289057724,
+          "found_optimum": false,
+          "feasible_percent": 58.67,
+          "feasible_shots": 5867,
+          "simulation_seconds": 20.141649700002745,
+          "best_feasible_stocks": "BAC COST CSCO DIS GOOGL JPM KO MA META MSFT ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 50,
+          "best_feasible_energy": -11163.831286326886,
+          "best_feasible_objective": 3.2290517003038985,
+          "difference": 0.6262186580570415,
+          "found_optimum": false,
+          "feasible_percent": 57.9,
+          "feasible_shots": 5790,
+          "simulation_seconds": 22.211319099995308,
+          "best_feasible_stocks": "BAC COST CRM CSCO DIS GOOGL HD JPM KO MSFT NFLX ORCL PEP PG WMT"
+        },
+        {
+          "seed": 51,
+          "best_feasible_energy": -11164.004282602053,
+          "best_feasible_objective": 3.0560554251369467,
+          "difference": 0.45322238289008965,
+          "found_optimum": false,
+          "feasible_percent": 59.29,
+          "feasible_shots": 5929,
+          "simulation_seconds": 21.626932899991516,
+          "best_feasible_stocks": "AAPL BAC COST CRM CSCO GOOGL HD JPM KO MA NFLX ORCL PEP PG WMT"
+        }
+      ],
+      "statistics": {
+        "mean": 3.135200865920706,
+        "std": 0.11759516873619641,
+        "best": 2.9540000773668,
+        "worst": 3.34477509889075,
+        "valid_percent": 58.64699999999999,
+        "seconds": 20.275297670002328,
+        "found_optimum": 0
+      }
+    },
+    {
+      "finished_at": "2026-12-30T23:57:40",
+      "optimizer": "Powell",
+      "num_stocks": 25,
+      "num_selected": 15,
+      "depth": 2,
+      "shots": 15000,
+      "gammas_scaled": [
+        0.18851888074642184,
+        0.9725771465855879
+      ],
+      "gammas": [
+        0.0015202926197678578,
+        0.007843256082651105
+      ],
+      "betas": [
+        -0.2593501360604215,
+        -0.0549707466954649
+      ],
+      "optimal_objective": 2.602833042246857,
+      "runs": [
+        {
+          "seed": 42,
+          "best_feasible_energy": -11164.154749750462,
+          "best_feasible_objective": 2.90558827672794,
+          "difference": 0.3027552344810829,
+          "found_optimum": false,
+          "feasible_percent": 58.49333333333333,
+          "feasible_shots": 8774,
+          "simulation_seconds": 21.18365270004142,
+          "best_feasible_stocks": "AAPL BAC COST CRM CSCO HD JPM KO MA MSFT ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 43,
+          "best_feasible_energy": -11163.842176890093,
+          "best_feasible_objective": 3.2181611370961036,
+          "difference": 0.6153280948492466,
+          "found_optimum": false,
+          "feasible_percent": 58.81999999999999,
+          "feasible_shots": 8823,
+          "simulation_seconds": 21.946098699991126,
+          "best_feasible_stocks": "AMZN BAC COST CSCO GOOGL HD INTC JPM KO MA ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 44,
+          "best_feasible_energy": -11164.106337949823,
+          "best_feasible_objective": 2.9540000773668,
+          "difference": 0.35116703511994274,
+          "found_optimum": false,
+          "feasible_percent": 59.57333333333333,
+          "feasible_shots": 8936,
+          "simulation_seconds": 21.175896600005217,
+          "best_feasible_stocks": "BAC COST CRM CSCO GOOGL HD JPM KO MSFT NVDA ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 45,
+          "best_feasible_energy": -11163.89867065437,
+          "best_feasible_objective": 3.161667372820375,
+          "difference": 0.558834330573518,
+          "found_optimum": false,
+          "feasible_percent": 59.153333333333336,
+          "feasible_shots": 8873,
+          "simulation_seconds": 21.050802299985662,
+          "best_feasible_stocks": "AAPL BAC COST CSCO GOOGL HD JPM KO MA MSFT NVDA ORCL PG V WMT"
+        },
+        {
+          "seed": 46,
+          "best_feasible_energy": -11164.08496176433,
+          "best_feasible_objective": 2.9753762628588447,
+          "difference": 0.37254322061198764,
+          "found_optimum": false,
+          "feasible_percent": 58.57333333333333,
+          "feasible_shots": 8786,
+          "simulation_seconds": 21.75512530002743,
+          "best_feasible_stocks": "AAPL BAC COST CSCO GOOGL HD INTC JPM KO MSFT ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 47,
+          "best_feasible_energy": -11164.185287622662,
+          "best_feasible_objective": 2.8750504045274283,
+          "difference": 0.27221736228057125,
+          "found_optimum": false,
+          "feasible_percent": 58.086666666666666,
+          "feasible_shots": 8713,
+          "simulation_seconds": 22.03765749995364,
+          "best_feasible_stocks": "AAPL BAC COST CSCO GOOGL HD JPM KO MA MSFT NVDA PEP PG V WMT"
+        },
+        {
+          "seed": 48,
+          "best_feasible_energy": -11164.044646353104,
+          "best_feasible_objective": 3.0156916740852466,
+          "difference": 0.41285863183838956,
+          "found_optimum": false,
+          "feasible_percent": 58.52,
+          "feasible_shots": 8778,
+          "simulation_seconds": 25.176032799994573,
+          "best_feasible_stocks": "AMZN BAC COST CSCO GOOGL HD JPM KO MSFT NVDA ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 49,
+          "best_feasible_energy": -11163.972772556037,
+          "best_feasible_objective": 3.0875654711526295,
+          "difference": 0.4847324289057724,
+          "found_optimum": false,
+          "feasible_percent": 58.69333333333333,
+          "feasible_shots": 8804,
+          "simulation_seconds": 20.925359299988486,
+          "best_feasible_stocks": "BAC COST CSCO DIS GOOGL JPM KO MA META MSFT ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 50,
+          "best_feasible_energy": -11163.949368665444,
+          "best_feasible_objective": 3.110969361745447,
+          "difference": 0.5081363194985897,
+          "found_optimum": false,
+          "feasible_percent": 58.18666666666667,
+          "feasible_shots": 8728,
+          "simulation_seconds": 21.311159000033513,
+          "best_feasible_stocks": "AAPL AMZN BAC COST CRM CSCO GOOGL HD JPM KO ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 51,
+          "best_feasible_energy": -11164.004282602053,
+          "best_feasible_objective": 3.0560554251369467,
+          "difference": 0.45322238289008965,
+          "found_optimum": false,
+          "feasible_percent": 59.31333333333333,
+          "feasible_shots": 8897,
+          "simulation_seconds": 21.595203100005165,
+          "best_feasible_stocks": "AAPL BAC COST CRM CSCO GOOGL HD JPM KO MA NFLX ORCL PEP PG WMT"
+        }
+      ],
+      "statistics": {
+        "mean": 3.036012546351776,
+        "std": 0.11124559054761604,
+        "best": 2.8750504045274283,
+        "worst": 3.2181611370961036,
+        "valid_percent": 58.741333333333316,
+        "seconds": 21.815698730002623,
+        "found_optimum": 0
+      }
+    },
+    {
+      "finished_at": "2026-12-31T00:00:10",
+      "optimizer": "Powell",
+      "num_stocks": 25,
+      "num_selected": 15,
+      "depth": 2,
+      "shots": 20000,
+      "gammas_scaled": [
+        0.18851888074642184,
+        0.9725771465855879
+      ],
+      "gammas": [
+        0.0015202926197678578,
+        0.007843256082651105
+      ],
+      "betas": [
+        -0.2593501360604215,
+        -0.0549707466954649
+      ],
+      "optimal_objective": 2.602833042246857,
+      "runs": [
+        {
+          "seed": 42,
+          "best_feasible_energy": -11164.154749750462,
+          "best_feasible_objective": 2.90558827672794,
+          "difference": 0.3027552344810829,
+          "found_optimum": false,
+          "feasible_percent": 58.935,
+          "feasible_shots": 11787,
+          "simulation_seconds": 18.65055110002868,
+          "best_feasible_stocks": "AAPL BAC COST CRM CSCO HD JPM KO MA MSFT ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 43,
+          "best_feasible_energy": -11163.950565720374,
+          "best_feasible_objective": 3.109772306816012,
+          "difference": 0.5069392645691551,
+          "found_optimum": false,
+          "feasible_percent": 58.209999999999994,
+          "feasible_shots": 11642,
+          "simulation_seconds": 18.26544800004922,
+          "best_feasible_stocks": "BAC COST CSCO DIS GOOGL HD INTC JPM KO MSFT ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 44,
+          "best_feasible_energy": -11164.106337949823,
+          "best_feasible_objective": 2.9540000773668,
+          "difference": 0.35116703511994274,
+          "found_optimum": false,
+          "feasible_percent": 59.665,
+          "feasible_shots": 11933,
+          "simulation_seconds": 11.957078500010539,
+          "best_feasible_stocks": "BAC COST CRM CSCO GOOGL HD JPM KO MSFT NVDA ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 45,
+          "best_feasible_energy": -11163.95664510501,
+          "best_feasible_objective": 3.103692922179107,
+          "difference": 0.5008598799322499,
+          "found_optimum": false,
+          "feasible_percent": 59.075,
+          "feasible_shots": 11815,
+          "simulation_seconds": 13.510102899977937,
+          "best_feasible_stocks": "AAPL BAC COST CSCO DIS JPM KO MA MSFT NVDA ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 46,
+          "best_feasible_energy": -11164.08496176433,
+          "best_feasible_objective": 2.9753762628588447,
+          "difference": 0.37254322061198764,
+          "found_optimum": false,
+          "feasible_percent": 58.540000000000006,
+          "feasible_shots": 11708,
+          "simulation_seconds": 13.995346399955451,
+          "best_feasible_stocks": "AAPL BAC COST CSCO GOOGL HD INTC JPM KO MSFT ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 47,
+          "best_feasible_energy": -11164.185287622662,
+          "best_feasible_objective": 2.8750504045274283,
+          "difference": 0.27221736228057125,
+          "found_optimum": false,
+          "feasible_percent": 58.15,
+          "feasible_shots": 11630,
+          "simulation_seconds": 14.885858999972697,
+          "best_feasible_stocks": "AAPL BAC COST CSCO GOOGL HD JPM KO MA MSFT NVDA PEP PG V WMT"
+        },
+        {
+          "seed": 48,
+          "best_feasible_energy": -11164.044646353104,
+          "best_feasible_objective": 3.0156916740852466,
+          "difference": 0.41285863183838956,
+          "found_optimum": false,
+          "feasible_percent": 58.365,
+          "feasible_shots": 11673,
+          "simulation_seconds": 12.1293095999863,
+          "best_feasible_stocks": "AMZN BAC COST CSCO GOOGL HD JPM KO MSFT NVDA ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 49,
+          "best_feasible_energy": -11163.972772556037,
+          "best_feasible_objective": 3.0875654711526295,
+          "difference": 0.4847324289057724,
+          "found_optimum": false,
+          "feasible_percent": 58.98,
+          "feasible_shots": 11796,
+          "simulation_seconds": 12.318933399976231,
+          "best_feasible_stocks": "BAC COST CSCO DIS GOOGL JPM KO MA META MSFT ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 50,
+          "best_feasible_energy": -11163.949368665444,
+          "best_feasible_objective": 3.110969361745447,
+          "difference": 0.5081363194985897,
+          "found_optimum": false,
+          "feasible_percent": 58.525000000000006,
+          "feasible_shots": 11705,
+          "simulation_seconds": 13.895101999980398,
+          "best_feasible_stocks": "AAPL AMZN BAC COST CRM CSCO GOOGL HD JPM KO ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 51,
+          "best_feasible_energy": -11164.004282602053,
+          "best_feasible_objective": 3.0560554251369467,
+          "difference": 0.45322238289008965,
+          "found_optimum": false,
+          "feasible_percent": 59.08,
+          "feasible_shots": 11816,
+          "simulation_seconds": 17.63610779994633,
+          "best_feasible_stocks": "AAPL BAC COST CRM CSCO GOOGL HD JPM KO MA NFLX ORCL PEP PG WMT"
+        }
+      ],
+      "statistics": {
+        "mean": 3.01937621825964,
+        "std": 0.08798134248778143,
+        "best": 2.8750504045274283,
+        "worst": 3.110969361745447,
+        "valid_percent": 58.7525,
+        "seconds": 14.724383869988378,
+        "found_optimum": 0
+      }
+    },
+    {
+      "finished_at": "2026-12-31T00:03:08",
+      "optimizer": "Powell",
+      "num_stocks": 25,
+      "num_selected": 15,
+      "depth": 2,
+      "shots": 30000,
+      "gammas_scaled": [
+        0.18851888074642184,
+        0.9725771465855879
+      ],
+      "gammas": [
+        0.0015202926197678578,
+        0.007843256082651105
+      ],
+      "betas": [
+        -0.2593501360604215,
+        -0.0549707466954649
+      ],
+      "optimal_objective": 2.602833042246857,
+      "runs": [
+        {
+          "seed": 42,
+          "best_feasible_energy": -11164.154749750462,
+          "best_feasible_objective": 2.90558827672794,
+          "difference": 0.3027552344810829,
+          "found_optimum": false,
+          "feasible_percent": 58.916666666666664,
+          "feasible_shots": 17675,
+          "simulation_seconds": 17.064630299981218,
+          "best_feasible_stocks": "AAPL BAC COST CRM CSCO HD JPM KO MA MSFT ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 43,
+          "best_feasible_energy": -11163.950565720374,
+          "best_feasible_objective": 3.109772306816012,
+          "difference": 0.5069392645691551,
+          "found_optimum": false,
+          "feasible_percent": 58.203333333333326,
+          "feasible_shots": 17461,
+          "simulation_seconds": 17.729483200004324,
+          "best_feasible_stocks": "BAC COST CSCO DIS GOOGL HD INTC JPM KO MSFT ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 44,
+          "best_feasible_energy": -11164.106337949823,
+          "best_feasible_objective": 2.9540000773668,
+          "difference": 0.35116703511994274,
+          "found_optimum": false,
+          "feasible_percent": 59.19333333333333,
+          "feasible_shots": 17758,
+          "simulation_seconds": 19.033280899981037,
+          "best_feasible_stocks": "BAC COST CRM CSCO GOOGL HD JPM KO MSFT NVDA ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 45,
+          "best_feasible_energy": -11163.95664510501,
+          "best_feasible_objective": 3.103692922179107,
+          "difference": 0.5008598799322499,
+          "found_optimum": false,
+          "feasible_percent": 59.20666666666666,
+          "feasible_shots": 17762,
+          "simulation_seconds": 19.468403499980923,
+          "best_feasible_stocks": "AAPL BAC COST CSCO DIS JPM KO MA MSFT NVDA ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 46,
+          "best_feasible_energy": -11164.08496176433,
+          "best_feasible_objective": 2.9753762628588447,
+          "difference": 0.37254322061198764,
+          "found_optimum": false,
+          "feasible_percent": 58.589999999999996,
+          "feasible_shots": 17577,
+          "simulation_seconds": 17.42929359996924,
+          "best_feasible_stocks": "AAPL BAC COST CSCO GOOGL HD INTC JPM KO MSFT ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 47,
+          "best_feasible_energy": -11164.185287622662,
+          "best_feasible_objective": 2.8750504045274283,
+          "difference": 0.27221736228057125,
+          "found_optimum": false,
+          "feasible_percent": 58.42,
+          "feasible_shots": 17526,
+          "simulation_seconds": 17.382698500005063,
+          "best_feasible_stocks": "AAPL BAC COST CSCO GOOGL HD JPM KO MA MSFT NVDA PEP PG V WMT"
+        },
+        {
+          "seed": 48,
+          "best_feasible_energy": -11164.044646353104,
+          "best_feasible_objective": 3.0156916740852466,
+          "difference": 0.41285863183838956,
+          "found_optimum": false,
+          "feasible_percent": 58.54666666666667,
+          "feasible_shots": 17564,
+          "simulation_seconds": 15.477011899987701,
+          "best_feasible_stocks": "AMZN BAC COST CSCO GOOGL HD JPM KO MSFT NVDA ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 49,
+          "best_feasible_energy": -11163.972772556037,
+          "best_feasible_objective": 3.0875654711526295,
+          "difference": 0.4847324289057724,
+          "found_optimum": false,
+          "feasible_percent": 58.599999999999994,
+          "feasible_shots": 17580,
+          "simulation_seconds": 16.962048700021114,
+          "best_feasible_stocks": "BAC COST CSCO DIS GOOGL JPM KO MA META MSFT ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 50,
+          "best_feasible_energy": -11163.949368665444,
+          "best_feasible_objective": 3.110969361745447,
+          "difference": 0.5081363194985897,
+          "found_optimum": false,
+          "feasible_percent": 58.919999999999995,
+          "feasible_shots": 17676,
+          "simulation_seconds": 16.059588200005237,
+          "best_feasible_stocks": "AAPL AMZN BAC COST CRM CSCO GOOGL HD JPM KO ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 51,
+          "best_feasible_energy": -11164.004282602053,
+          "best_feasible_objective": 3.0560554251369467,
+          "difference": 0.45322238289008965,
+          "found_optimum": false,
+          "feasible_percent": 59.11666666666666,
+          "feasible_shots": 17735,
+          "simulation_seconds": 16.422333299997263,
+          "best_feasible_stocks": "AAPL BAC COST CRM CSCO GOOGL HD JPM KO MA NFLX ORCL PEP PG WMT"
+        }
+      ],
+      "statistics": {
+        "mean": 3.01937621825964,
+        "std": 0.08798134248778143,
+        "best": 2.8750504045274283,
+        "worst": 3.110969361745447,
+        "valid_percent": 58.771333333333324,
+        "seconds": 17.302877209993312,
+        "found_optimum": 0
+      }
+    },
+    {
+      "finished_at": "2026-12-31T00:06:11",
+      "optimizer": "Powell",
+      "num_stocks": 25,
+      "num_selected": 15,
+      "depth": 2,
+      "shots": 50000,
+      "gammas_scaled": [
+        0.18851888074642184,
+        0.9725771465855879
+      ],
+      "gammas": [
+        0.0015202926197678578,
+        0.007843256082651105
+      ],
+      "betas": [
+        -0.2593501360604215,
+        -0.0549707466954649
+      ],
+      "optimal_objective": 2.602833042246857,
+      "runs": [
+        {
+          "seed": 42,
+          "best_feasible_energy": -11164.154749750462,
+          "best_feasible_objective": 2.90558827672794,
+          "difference": 0.3027552344810829,
+          "found_optimum": false,
+          "feasible_percent": 59.036,
+          "feasible_shots": 29518,
+          "simulation_seconds": 20.805437700008042,
+          "best_feasible_stocks": "AAPL BAC COST CRM CSCO HD JPM KO MA MSFT ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 43,
+          "best_feasible_energy": -11163.950565720374,
+          "best_feasible_objective": 3.109772306816012,
+          "difference": 0.5069392645691551,
+          "found_optimum": false,
+          "feasible_percent": 58.536,
+          "feasible_shots": 29268,
+          "simulation_seconds": 16.70763189997524,
+          "best_feasible_stocks": "BAC COST CSCO DIS GOOGL HD INTC JPM KO MSFT ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 44,
+          "best_feasible_energy": -11164.143554441407,
+          "best_feasible_objective": 2.9167835857824684,
+          "difference": 0.31395054353561136,
+          "found_optimum": false,
+          "feasible_percent": 59.094,
+          "feasible_shots": 29547,
+          "simulation_seconds": 15.043690600025002,
+          "best_feasible_stocks": "ADBE BAC COST CSCO GOOGL HD JPM KO MA MSFT ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 45,
+          "best_feasible_energy": -11163.958976341597,
+          "best_feasible_objective": 3.1013616855925648,
+          "difference": 0.4985286433457077,
+          "found_optimum": false,
+          "feasible_percent": 59.068,
+          "feasible_shots": 29534,
+          "simulation_seconds": 20.469872499990743,
+          "best_feasible_stocks": "AAPL BAC COST DIS GOOGL HD JPM KO MSFT NVDA ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 46,
+          "best_feasible_energy": -11164.08496176433,
+          "best_feasible_objective": 2.9753762628588447,
+          "difference": 0.37254322061198764,
+          "found_optimum": false,
+          "feasible_percent": 58.931999999999995,
+          "feasible_shots": 29466,
+          "simulation_seconds": 15.161331599985715,
+          "best_feasible_stocks": "AAPL BAC COST CSCO GOOGL HD INTC JPM KO MSFT ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 47,
+          "best_feasible_energy": -11164.185287622662,
+          "best_feasible_objective": 2.8750504045274283,
+          "difference": 0.27221736228057125,
+          "found_optimum": false,
+          "feasible_percent": 58.672000000000004,
+          "feasible_shots": 29336,
+          "simulation_seconds": 15.652628899959382,
+          "best_feasible_stocks": "AAPL BAC COST CSCO GOOGL HD JPM KO MA MSFT NVDA PEP PG V WMT"
+        },
+        {
+          "seed": 48,
+          "best_feasible_energy": -11164.044646353104,
+          "best_feasible_objective": 3.0156916740852466,
+          "difference": 0.41285863183838956,
+          "found_optimum": false,
+          "feasible_percent": 58.504,
+          "feasible_shots": 29252,
+          "simulation_seconds": 21.429064800031483,
+          "best_feasible_stocks": "AMZN BAC COST CSCO GOOGL HD JPM KO MSFT NVDA ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 49,
+          "best_feasible_energy": -11163.972772556037,
+          "best_feasible_objective": 3.0875654711526295,
+          "difference": 0.4847324289057724,
+          "found_optimum": false,
+          "feasible_percent": 58.660000000000004,
+          "feasible_shots": 29330,
+          "simulation_seconds": 16.99359180004103,
+          "best_feasible_stocks": "BAC COST CSCO DIS GOOGL JPM KO MA META MSFT ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 50,
+          "best_feasible_energy": -11164.09280658472,
+          "best_feasible_objective": 2.967531442469408,
+          "difference": 0.36469840022255084,
+          "found_optimum": false,
+          "feasible_percent": 58.896,
+          "feasible_shots": 29448,
+          "simulation_seconds": 15.818010899994988,
+          "best_feasible_stocks": "AAPL BAC COST CSCO DIS GOOGL HD JPM KO MA MSFT PEP PG V WMT"
+        },
+        {
+          "seed": 51,
+          "best_feasible_energy": -11164.004282602053,
+          "best_feasible_objective": 3.0560554251369467,
+          "difference": 0.45322238289008965,
+          "found_optimum": false,
+          "feasible_percent": 59.18600000000001,
+          "feasible_shots": 29593,
+          "simulation_seconds": 17.27475779998349,
+          "best_feasible_stocks": "AAPL BAC COST CRM CSCO GOOGL HD JPM KO MA NFLX ORCL PEP PG WMT"
+        }
+      ],
+      "statistics": {
+        "mean": 3.001077653514949,
+        "std": 0.08594582951167715,
+        "best": 2.8750504045274283,
+        "worst": 3.109772306816012,
+        "valid_percent": 58.8584,
+        "seconds": 17.535601849999512,
+        "found_optimum": 0
+      }
+    },
+    {
+      "finished_at": "2026-12-31T00:08:39",
+      "optimizer": "L-BFGS-B",
+      "num_stocks": 25,
+      "num_selected": 15,
+      "depth": 2,
+      "shots": 4096,
+      "gammas_scaled": [
+        0.18866451860827022,
+        0.9734363753774492
+      ],
+      "gammas": [
+        0.001521467102480943,
+        0.007850185251685987
+      ],
+      "betas": [
+        -0.2592576864145393,
+        -0.05488858431827377
+      ],
+      "optimal_objective": 2.602833042246857,
+      "runs": [
+        {
+          "seed": 42,
+          "best_feasible_energy": -11163.874888963717,
+          "best_feasible_objective": 3.1854490634723334,
+          "difference": 0.5826160212254763,
+          "found_optimum": false,
+          "feasible_percent": 58.4716796875,
+          "feasible_shots": 2395,
+          "simulation_seconds": 17.52520309999818,
+          "best_feasible_stocks": "COST CSCO DIS GOOGL HD JPM KO MA NFLX NVDA ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 43,
+          "best_feasible_energy": -11163.778385705293,
+          "best_feasible_objective": 3.2819523218968243,
+          "difference": 0.6791192796499672,
+          "found_optimum": false,
+          "feasible_percent": 59.033203125,
+          "feasible_shots": 2418,
+          "simulation_seconds": 14.960300099977758,
+          "best_feasible_stocks": "AAPL BAC COST CRM GOOGL JPM KO MA MSFT NFLX ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 44,
+          "best_feasible_energy": -11163.708082572997,
+          "best_feasible_objective": 3.3522554541923455,
+          "difference": 0.7494224119454884,
+          "found_optimum": false,
+          "feasible_percent": 58.3251953125,
+          "feasible_shots": 2389,
+          "simulation_seconds": 15.063503199955449,
+          "best_feasible_stocks": "AAPL COST CSCO GOOGL HD JPM KO MA META MSFT NVDA ORCL PEP PG WMT"
+        },
+        {
+          "seed": 45,
+          "best_feasible_energy": -11163.666078016304,
+          "best_feasible_objective": 3.3942600108857732,
+          "difference": 0.7914269686389162,
+          "found_optimum": false,
+          "feasible_percent": 59.1064453125,
+          "feasible_shots": 2421,
+          "simulation_seconds": 14.323430099990219,
+          "best_feasible_stocks": "AAPL BAC COST DIS HD JPM KO MA NFLX NVDA ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 46,
+          "best_feasible_energy": -11163.638627540893,
+          "best_feasible_objective": 3.4217104862964334,
+          "difference": 0.8188774440495763,
+          "found_optimum": false,
+          "feasible_percent": 57.7392578125,
+          "feasible_shots": 2365,
+          "simulation_seconds": 13.883805299992673,
+          "best_feasible_stocks": "AMZN BAC COST CSCO GOOGL HD JPM KO MA ORCL PEP PG TSLA V WMT"
+        },
+        {
+          "seed": 47,
+          "best_feasible_energy": -11163.6821420351,
+          "best_feasible_objective": 3.3781959920888767,
+          "difference": 0.7753629498420196,
+          "found_optimum": false,
+          "feasible_percent": 58.251953125,
+          "feasible_shots": 2386,
+          "simulation_seconds": 15.428979799966328,
+          "best_feasible_stocks": "AAPL BAC COST CRM CSCO GOOGL HD JPM KO MSFT NFLX ORCL PEP V WMT"
+        },
+        {
+          "seed": 48,
+          "best_feasible_energy": -11163.86735073931,
+          "best_feasible_objective": 3.1929872878790775,
+          "difference": 0.5901542456322204,
+          "found_optimum": false,
+          "feasible_percent": 59.9853515625,
+          "feasible_shots": 2457,
+          "simulation_seconds": 14.148432500020135,
+          "best_feasible_stocks": "BAC COST CRM CSCO DIS HD JPM KO MSFT NVDA ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 49,
+          "best_feasible_energy": -11163.81743667933,
+          "best_feasible_objective": 3.2429013478595152,
+          "difference": 0.6400683056126582,
+          "found_optimum": false,
+          "feasible_percent": 59.033203125,
+          "feasible_shots": 2418,
+          "simulation_seconds": 14.593717300042044,
+          "best_feasible_stocks": "BAC COST CSCO HD JPM KO MA META NFLX NVDA ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 50,
+          "best_feasible_energy": -11163.370344547706,
+          "best_feasible_objective": 3.6899934794837463,
+          "difference": 1.0871604372368893,
+          "found_optimum": false,
+          "feasible_percent": 58.9599609375,
+          "feasible_shots": 2415,
+          "simulation_seconds": 13.73619259998668,
+          "best_feasible_stocks": "AAPL ADBE COST CSCO DIS GOOGL HD JPM KO MA MSFT NVDA PEP PG WMT"
+        },
+        {
+          "seed": 51,
+          "best_feasible_energy": -11163.705802405559,
+          "best_feasible_objective": 3.35453562163093,
+          "difference": 0.751702579384073,
+          "found_optimum": false,
+          "feasible_percent": 59.0576171875,
+          "feasible_shots": 2419,
+          "simulation_seconds": 14.126180199964438,
+          "best_feasible_stocks": "AMZN COST CRM CSCO DIS GOOGL HD JPM KO MA ORCL PEP PG V WMT"
+        }
+      ],
+      "statistics": {
+        "mean": 3.3494241065685855,
+        "std": 0.1458099505596284,
+        "best": 3.1854490634723334,
+        "worst": 3.6899934794837463,
+        "valid_percent": 58.79638671875,
+        "seconds": 14.77897441998939,
+        "found_optimum": 0
+      }
+    },
+    {
+      "finished_at": "2026-12-31T00:11:25",
+      "optimizer": "L-BFGS-B",
+      "num_stocks": 25,
+      "num_selected": 15,
+      "depth": 2,
+      "shots": 10000,
+      "gammas_scaled": [
+        0.18866451860827022,
+        0.9734363753774492
+      ],
+      "gammas": [
+        0.001521467102480943,
+        0.007850185251685987
+      ],
+      "betas": [
+        -0.2592576864145393,
+        -0.05488858431827377
+      ],
+      "optimal_objective": 2.602833042246857,
+      "runs": [
+        {
+          "seed": 42,
+          "best_feasible_energy": -11164.008939486657,
+          "best_feasible_objective": 3.0513985405323183,
+          "difference": 0.4485654982854612,
+          "found_optimum": false,
+          "feasible_percent": 59.019999999999996,
+          "feasible_shots": 5902,
+          "simulation_seconds": 13.577846299973316,
+          "best_feasible_stocks": "BAC COST CSCO GOOGL HD INTC JPM KO MSFT NFLX ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 43,
+          "best_feasible_energy": -11163.778385705293,
+          "best_feasible_objective": 3.2819523218968243,
+          "difference": 0.6791192796499672,
+          "found_optimum": false,
+          "feasible_percent": 59.040000000000006,
+          "feasible_shots": 5904,
+          "simulation_seconds": 13.849863599985838,
+          "best_feasible_stocks": "AAPL BAC COST CRM GOOGL JPM KO MA MSFT NFLX ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 44,
+          "best_feasible_energy": -11163.76231013929,
+          "best_feasible_objective": 3.298027887900389,
+          "difference": 0.695194845653532,
+          "found_optimum": false,
+          "feasible_percent": 58.550000000000004,
+          "feasible_shots": 5855,
+          "simulation_seconds": 15.060052900051232,
+          "best_feasible_stocks": "AAPL COST CRM CSCO DIS GOOGL HD JPM KO NVDA ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 45,
+          "best_feasible_energy": -11163.666784500172,
+          "best_feasible_objective": 3.3935535270175023,
+          "difference": 0.7907204847706453,
+          "found_optimum": false,
+          "feasible_percent": 58.57,
+          "feasible_shots": 5857,
+          "simulation_seconds": 14.074893400014844,
+          "best_feasible_stocks": "AAPL BAC COST HD INTC JPM KO MA MSFT NVDA ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 46,
+          "best_feasible_energy": -11163.696267336923,
+          "best_feasible_objective": 3.3640706902660895,
+          "difference": 0.7612376480192324,
+          "found_optimum": false,
+          "feasible_percent": 58.230000000000004,
+          "feasible_shots": 5823,
+          "simulation_seconds": 17.023831300029997,
+          "best_feasible_stocks": "AAPL BAC COST CSCO DIS GOOGL HD JPM KO META NVDA ORCL PEP PG WMT"
+        },
+        {
+          "seed": 47,
+          "best_feasible_energy": -11163.756979009793,
+          "best_feasible_objective": 3.3033590173963603,
+          "difference": 0.7005259751495032,
+          "found_optimum": false,
+          "feasible_percent": 58.93000000000001,
+          "feasible_shots": 5893,
+          "simulation_seconds": 16.352360700024292,
+          "best_feasible_stocks": "COST CSCO DIS GOOGL HD JPM KO MA META NFLX ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 48,
+          "best_feasible_energy": -11164.096123339083,
+          "best_feasible_objective": 2.9642146881069493,
+          "difference": 0.36138164586009225,
+          "found_optimum": false,
+          "feasible_percent": 58.650000000000006,
+          "feasible_shots": 5865,
+          "simulation_seconds": 18.439610999950673,
+          "best_feasible_stocks": "AAPL AMZN BAC COST CSCO GOOGL JPM KO MA MSFT ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 49,
+          "best_feasible_energy": -11163.81743667933,
+          "best_feasible_objective": 3.2429013478595152,
+          "difference": 0.6400683056126582,
+          "found_optimum": false,
+          "feasible_percent": 59.17,
+          "feasible_shots": 5917,
+          "simulation_seconds": 17.963808999978937,
+          "best_feasible_stocks": "BAC COST CSCO HD JPM KO MA META NFLX NVDA ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 50,
+          "best_feasible_energy": -11163.800144646515,
+          "best_feasible_objective": 3.2601933806745365,
+          "difference": 0.6573603384276794,
+          "found_optimum": false,
+          "feasible_percent": 58.84,
+          "feasible_shots": 5884,
+          "simulation_seconds": 18.945019999984652,
+          "best_feasible_stocks": "COST CRM CSCO DIS GOOGL HD JPM KO MA NFLX ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 51,
+          "best_feasible_energy": -11163.88176632338,
+          "best_feasible_objective": 3.1785717038092116,
+          "difference": 0.5757386615623545,
+          "found_optimum": false,
+          "feasible_percent": 59.419999999999995,
+          "feasible_shots": 5942,
+          "simulation_seconds": 18.883984999964014,
+          "best_feasible_stocks": "ADBE BAC COST CSCO GOOGL HD JPM KO MA MSFT NVDA ORCL PEP PG WMT"
+        }
+      ],
+      "statistics": {
+        "mean": 3.2338243105459696,
+        "std": 0.13480442763792555,
+        "best": 2.9642146881069493,
+        "worst": 3.3935535270175023,
+        "valid_percent": 58.842,
+        "seconds": 16.417127319995778,
+        "found_optimum": 0
+      }
+    },
+    {
+      "finished_at": "2026-12-31T00:14:09",
+      "optimizer": "L-BFGS-B",
+      "num_stocks": 25,
+      "num_selected": 15,
+      "depth": 2,
+      "shots": 15000,
+      "gammas_scaled": [
+        0.18866451860827022,
+        0.9734363753774492
+      ],
+      "gammas": [
+        0.001521467102480943,
+        0.007850185251685987
+      ],
+      "betas": [
+        -0.2592576864145393,
+        -0.05488858431827377
+      ],
+      "optimal_objective": 2.602833042246857,
+      "runs": [
+        {
+          "seed": 42,
+          "best_feasible_energy": -11164.008939486657,
+          "best_feasible_objective": 3.0513985405323183,
+          "difference": 0.4485654982854612,
+          "found_optimum": false,
+          "feasible_percent": 58.96,
+          "feasible_shots": 8844,
+          "simulation_seconds": 17.297967099992093,
+          "best_feasible_stocks": "BAC COST CSCO GOOGL HD INTC JPM KO MSFT NFLX ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 43,
+          "best_feasible_energy": -11163.859354503418,
+          "best_feasible_objective": 3.200983523771356,
+          "difference": 0.5981504815244989,
+          "found_optimum": false,
+          "feasible_percent": 58.88666666666666,
+          "feasible_shots": 8833,
+          "simulation_seconds": 13.651087099977303,
+          "best_feasible_stocks": "AMZN BAC COST CSCO DIS GOOGL HD JPM KO NFLX ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 44,
+          "best_feasible_energy": -11163.76231013929,
+          "best_feasible_objective": 3.298027887900389,
+          "difference": 0.695194845653532,
+          "found_optimum": false,
+          "feasible_percent": 58.599999999999994,
+          "feasible_shots": 8790,
+          "simulation_seconds": 13.107058599998709,
+          "best_feasible_stocks": "AAPL COST CRM CSCO DIS GOOGL HD JPM KO NVDA ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 45,
+          "best_feasible_energy": -11163.843713950975,
+          "best_feasible_objective": 3.21662407621443,
+          "difference": 0.6137910339675727,
+          "found_optimum": false,
+          "feasible_percent": 58.233333333333334,
+          "feasible_shots": 8735,
+          "simulation_seconds": 13.521204199991189,
+          "best_feasible_stocks": "AAPL AMZN BAC COST GOOGL HD JPM KO MA NFLX ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 46,
+          "best_feasible_energy": -11163.696267336923,
+          "best_feasible_objective": 3.3640706902660895,
+          "difference": 0.7612376480192324,
+          "found_optimum": false,
+          "feasible_percent": 58.266666666666666,
+          "feasible_shots": 8740,
+          "simulation_seconds": 13.027118900034111,
+          "best_feasible_stocks": "AAPL BAC COST CSCO DIS GOOGL HD JPM KO META NVDA ORCL PEP PG WMT"
+        },
+        {
+          "seed": 47,
+          "best_feasible_energy": -11163.835159907529,
+          "best_feasible_objective": 3.2251781196609954,
+          "difference": 0.6223450774141384,
+          "found_optimum": false,
+          "feasible_percent": 58.486666666666665,
+          "feasible_shots": 8773,
+          "simulation_seconds": 18.088999299972784,
+          "best_feasible_stocks": "AAPL BAC COST CSCO DIS HD KO MA MSFT NVDA ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 48,
+          "best_feasible_energy": -11164.096123339083,
+          "best_feasible_objective": 2.9642146881069493,
+          "difference": 0.36138164586009225,
+          "found_optimum": false,
+          "feasible_percent": 58.593333333333334,
+          "feasible_shots": 8789,
+          "simulation_seconds": 16.648618599982,
+          "best_feasible_stocks": "AAPL AMZN BAC COST CSCO GOOGL JPM KO MA MSFT ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 49,
+          "best_feasible_energy": -11163.81743667933,
+          "best_feasible_objective": 3.2429013478595152,
+          "difference": 0.6400683056126582,
+          "found_optimum": false,
+          "feasible_percent": 59.18,
+          "feasible_shots": 8877,
+          "simulation_seconds": 19.032072000030894,
+          "best_feasible_stocks": "BAC COST CSCO HD JPM KO MA META NFLX NVDA ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 50,
+          "best_feasible_energy": -11163.800144646515,
+          "best_feasible_objective": 3.2601933806745365,
+          "difference": 0.6573603384276794,
+          "found_optimum": false,
+          "feasible_percent": 58.98,
+          "feasible_shots": 8847,
+          "simulation_seconds": 19.55847819999326,
+          "best_feasible_stocks": "COST CRM CSCO DIS GOOGL HD JPM KO MA NFLX ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 51,
+          "best_feasible_energy": -11164.065777325726,
+          "best_feasible_objective": 2.9945607014633424,
+          "difference": 0.39172765921648534,
+          "found_optimum": false,
+          "feasible_percent": 59.14666666666667,
+          "feasible_shots": 8872,
+          "simulation_seconds": 16.947585999965668,
+          "best_feasible_stocks": "AAPL BAC COST CSCO HD JPM KO MA NFLX NVDA ORCL PEP PG V WMT"
+        }
+      ],
+      "statistics": {
+        "mean": 3.1818152956449923,
+        "std": 0.13311618550613022,
+        "best": 2.9642146881069493,
+        "worst": 3.3640706902660895,
+        "valid_percent": 58.733333333333334,
+        "seconds": 16.0880189999938,
+        "found_optimum": 0
+      }
+    },
+    {
+      "finished_at": "2026-12-31T00:17:24",
+      "optimizer": "L-BFGS-B",
+      "num_stocks": 25,
+      "num_selected": 15,
+      "depth": 2,
+      "shots": 20000,
+      "gammas_scaled": [
+        0.18866451860827022,
+        0.9734363753774492
+      ],
+      "gammas": [
+        0.001521467102480943,
+        0.007850185251685987
+      ],
+      "betas": [
+        -0.2592576864145393,
+        -0.05488858431827377
+      ],
+      "optimal_objective": 2.602833042246857,
+      "runs": [
+        {
+          "seed": 42,
+          "best_feasible_energy": -11164.008939486657,
+          "best_feasible_objective": 3.0513985405323183,
+          "difference": 0.4485654982854612,
+          "found_optimum": false,
+          "feasible_percent": 58.975,
+          "feasible_shots": 11795,
+          "simulation_seconds": 16.968640699982643,
+          "best_feasible_stocks": "BAC COST CSCO GOOGL HD INTC JPM KO MSFT NFLX ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 43,
+          "best_feasible_energy": -11163.9182675928,
+          "best_feasible_objective": 3.1420704343890975,
+          "difference": 0.5392373921422404,
+          "found_optimum": false,
+          "feasible_percent": 58.955,
+          "feasible_shots": 11791,
+          "simulation_seconds": 17.18559990002541,
+          "best_feasible_stocks": "BAC COST CRM CSCO GOOGL HD INTC JPM KO MSFT ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 44,
+          "best_feasible_energy": -11164.214674353714,
+          "best_feasible_objective": 2.8456636734754284,
+          "difference": 0.2428306312285713,
+          "found_optimum": false,
+          "feasible_percent": 58.855000000000004,
+          "feasible_shots": 11771,
+          "simulation_seconds": 17.100545699999202,
+          "best_feasible_stocks": "AAPL BAC COST CRM CSCO GOOGL HD JPM KO MA ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 45,
+          "best_feasible_energy": -11163.994951214278,
+          "best_feasible_objective": 3.0653868129120383,
+          "difference": 0.4625537706651812,
+          "found_optimum": false,
+          "feasible_percent": 58.43000000000001,
+          "feasible_shots": 11686,
+          "simulation_seconds": 20.31824539997615,
+          "best_feasible_stocks": "AAPL AMZN BAC COST CSCO GOOGL HD JPM KO NVDA ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 46,
+          "best_feasible_energy": -11163.814286788118,
+          "best_feasible_objective": 3.246051239071676,
+          "difference": 0.6432181968248187,
+          "found_optimum": false,
+          "feasible_percent": 58.34,
+          "feasible_shots": 11668,
+          "simulation_seconds": 20.770319600007497,
+          "best_feasible_stocks": "AAPL COST CRM CSCO GOOGL HD JPM KO META MSFT ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 47,
+          "best_feasible_energy": -11163.99368586332,
+          "best_feasible_objective": 3.066652163870458,
+          "difference": 0.46381912162360095,
+          "found_optimum": false,
+          "feasible_percent": 58.660000000000004,
+          "feasible_shots": 11732,
+          "simulation_seconds": 19.79043349996209,
+          "best_feasible_stocks": "AAPL AMZN BAC CSCO GOOGL HD JPM KO MA MSFT ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 48,
+          "best_feasible_energy": -11164.096123339083,
+          "best_feasible_objective": 2.9642146881069493,
+          "difference": 0.36138164586009225,
+          "found_optimum": false,
+          "feasible_percent": 58.709999999999994,
+          "feasible_shots": 11742,
+          "simulation_seconds": 18.98072560003493,
+          "best_feasible_stocks": "AAPL AMZN BAC COST CSCO GOOGL JPM KO MA MSFT ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 49,
+          "best_feasible_energy": -11163.81743667933,
+          "best_feasible_objective": 3.2429013478595152,
+          "difference": 0.6400683056126582,
+          "found_optimum": false,
+          "feasible_percent": 59.25,
+          "feasible_shots": 11850,
+          "simulation_seconds": 21.655748200020753,
+          "best_feasible_stocks": "BAC COST CSCO HD JPM KO MA META NFLX NVDA ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 50,
+          "best_feasible_energy": -11163.800144646515,
+          "best_feasible_objective": 3.2601933806745365,
+          "difference": 0.6573603384276794,
+          "found_optimum": false,
+          "feasible_percent": 58.95,
+          "feasible_shots": 11790,
+          "simulation_seconds": 19.37922850000905,
+          "best_feasible_stocks": "COST CRM CSCO DIS GOOGL HD JPM KO MA NFLX ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 51,
+          "best_feasible_energy": -11164.065777325726,
+          "best_feasible_objective": 2.9945607014633424,
+          "difference": 0.39172765921648534,
+          "found_optimum": false,
+          "feasible_percent": 59.06,
+          "feasible_shots": 11812,
+          "simulation_seconds": 19.583109200000763,
+          "best_feasible_stocks": "AAPL BAC COST CSCO HD JPM KO MA NFLX NVDA ORCL PEP PG V WMT"
+        }
+      ],
+      "statistics": {
+        "mean": 3.087909298235536,
+        "std": 0.13607027023384188,
+        "best": 2.8456636734754284,
+        "worst": 3.2601933806745365,
+        "valid_percent": 58.81849999999999,
+        "seconds": 19.173259630001848,
+        "found_optimum": 0
+      }
+    },
+    {
+      "finished_at": "2026-12-31T00:20:46",
+      "optimizer": "L-BFGS-B",
+      "num_stocks": 25,
+      "num_selected": 15,
+      "depth": 2,
+      "shots": 30000,
+      "gammas_scaled": [
+        0.18866451860827022,
+        0.9734363753774492
+      ],
+      "gammas": [
+        0.001521467102480943,
+        0.007850185251685987
+      ],
+      "betas": [
+        -0.2592576864145393,
+        -0.05488858431827377
+      ],
+      "optimal_objective": 2.602833042246857,
+      "runs": [
+        {
+          "seed": 42,
+          "best_feasible_energy": -11164.154749750462,
+          "best_feasible_objective": 2.90558827672794,
+          "difference": 0.3027552344810829,
+          "found_optimum": false,
+          "feasible_percent": 59.22333333333333,
+          "feasible_shots": 17767,
+          "simulation_seconds": 17.91009669995401,
+          "best_feasible_stocks": "AAPL BAC COST CRM CSCO HD JPM KO MA MSFT ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 43,
+          "best_feasible_energy": -11163.9182675928,
+          "best_feasible_objective": 3.1420704343890975,
+          "difference": 0.5392373921422404,
+          "found_optimum": false,
+          "feasible_percent": 58.586666666666666,
+          "feasible_shots": 17576,
+          "simulation_seconds": 18.072728999948595,
+          "best_feasible_stocks": "BAC COST CRM CSCO GOOGL HD INTC JPM KO MSFT ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 44,
+          "best_feasible_energy": -11164.214674353714,
+          "best_feasible_objective": 2.8456636734754284,
+          "difference": 0.2428306312285713,
+          "found_optimum": false,
+          "feasible_percent": 58.763333333333335,
+          "feasible_shots": 17629,
+          "simulation_seconds": 20.210924300015904,
+          "best_feasible_stocks": "AAPL BAC COST CRM CSCO GOOGL HD JPM KO MA ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 45,
+          "best_feasible_energy": -11163.994951214278,
+          "best_feasible_objective": 3.0653868129120383,
+          "difference": 0.4625537706651812,
+          "found_optimum": false,
+          "feasible_percent": 58.68666666666667,
+          "feasible_shots": 17606,
+          "simulation_seconds": 20.206481400004122,
+          "best_feasible_stocks": "AAPL AMZN BAC COST CSCO GOOGL HD JPM KO NVDA ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 46,
+          "best_feasible_energy": -11164.069739624758,
+          "best_feasible_objective": 2.990598402431715,
+          "difference": 0.38776536018485785,
+          "found_optimum": false,
+          "feasible_percent": 58.73666666666667,
+          "feasible_shots": 17621,
+          "simulation_seconds": 20.965101500041783,
+          "best_feasible_stocks": "AAPL BAC COST CSCO DIS HD JPM KO MSFT NVDA ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 47,
+          "best_feasible_energy": -11163.99368586332,
+          "best_feasible_objective": 3.066652163870458,
+          "difference": 0.46381912162360095,
+          "found_optimum": false,
+          "feasible_percent": 58.90333333333333,
+          "feasible_shots": 17671,
+          "simulation_seconds": 24.549686199985445,
+          "best_feasible_stocks": "AAPL AMZN BAC CSCO GOOGL HD JPM KO MA MSFT ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 48,
+          "best_feasible_energy": -11164.096123339083,
+          "best_feasible_objective": 2.9642146881069493,
+          "difference": 0.36138164586009225,
+          "found_optimum": false,
+          "feasible_percent": 58.623333333333335,
+          "feasible_shots": 17587,
+          "simulation_seconds": 18.992658199975267,
+          "best_feasible_stocks": "AAPL AMZN BAC COST CSCO GOOGL JPM KO MA MSFT ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 49,
+          "best_feasible_energy": -11164.09280658472,
+          "best_feasible_objective": 2.967531442469408,
+          "difference": 0.36469840022255084,
+          "found_optimum": false,
+          "feasible_percent": 59.19333333333333,
+          "feasible_shots": 17758,
+          "simulation_seconds": 18.81979290000163,
+          "best_feasible_stocks": "AAPL BAC COST CSCO DIS GOOGL HD JPM KO MA MSFT PEP PG V WMT"
+        },
+        {
+          "seed": 50,
+          "best_feasible_energy": -11163.856720024341,
+          "best_feasible_objective": 3.2036180028480885,
+          "difference": 0.6007849606012314,
+          "found_optimum": false,
+          "feasible_percent": 59.38666666666666,
+          "feasible_shots": 17816,
+          "simulation_seconds": 20.06286559998989,
+          "best_feasible_stocks": "AAPL BAC COST CRM GOOGL HD JPM KO MSFT NVDA ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 51,
+          "best_feasible_energy": -11164.065777325726,
+          "best_feasible_objective": 2.9945607014633424,
+          "difference": 0.39172765921648534,
+          "found_optimum": false,
+          "feasible_percent": 59.19333333333333,
+          "feasible_shots": 17758,
+          "simulation_seconds": 17.55433339998126,
+          "best_feasible_stocks": "AAPL BAC COST CSCO HD JPM KO MA NFLX NVDA ORCL PEP PG V WMT"
+        }
+      ],
+      "statistics": {
+        "mean": 3.0145884598694463,
+        "std": 0.10719663189476783,
+        "best": 2.8456636734754284,
+        "worst": 3.2036180028480885,
+        "valid_percent": 58.92966666666666,
+        "seconds": 19.734466919989792,
+        "found_optimum": 0
+      }
+    },
+    {
+      "finished_at": "2026-12-31T00:24:08",
+      "optimizer": "L-BFGS-B",
+      "num_stocks": 25,
+      "num_selected": 15,
+      "depth": 2,
+      "shots": 50000,
+      "gammas_scaled": [
+        0.18866451860827022,
+        0.9734363753774492
+      ],
+      "gammas": [
+        0.001521467102480943,
+        0.007850185251685987
+      ],
+      "betas": [
+        -0.2592576864145393,
+        -0.05488858431827377
+      ],
+      "optimal_objective": 2.602833042246857,
+      "runs": [
+        {
+          "seed": 42,
+          "best_feasible_energy": -11164.457504984943,
+          "best_feasible_objective": 2.602833042246857,
+          "difference": 0.0,
+          "found_optimum": true,
+          "feasible_percent": 58.989999999999995,
+          "feasible_shots": 29495,
+          "simulation_seconds": 15.50790990004316,
+          "best_feasible_stocks": "AAPL BAC COST CSCO GOOGL HD JPM KO MA MSFT ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 43,
+          "best_feasible_energy": -11164.133281131459,
+          "best_feasible_objective": 2.927056895730857,
+          "difference": 0.32422385348399985,
+          "found_optimum": false,
+          "feasible_percent": 58.518,
+          "feasible_shots": 29259,
+          "simulation_seconds": 20.4524738000473,
+          "best_feasible_stocks": "AAPL AMZN BAC COST CSCO HD JPM KO MA MSFT ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 44,
+          "best_feasible_energy": -11164.214674353714,
+          "best_feasible_objective": 2.8456636734754284,
+          "difference": 0.2428306312285713,
+          "found_optimum": false,
+          "feasible_percent": 58.748,
+          "feasible_shots": 29374,
+          "simulation_seconds": 18.366912299999967,
+          "best_feasible_stocks": "AAPL BAC COST CRM CSCO GOOGL HD JPM KO MA ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 45,
+          "best_feasible_energy": -11163.994951214278,
+          "best_feasible_objective": 3.0653868129120383,
+          "difference": 0.4625537706651812,
+          "found_optimum": false,
+          "feasible_percent": 58.45,
+          "feasible_shots": 29225,
+          "simulation_seconds": 16.702187399961986,
+          "best_feasible_stocks": "AAPL AMZN BAC COST CSCO GOOGL HD JPM KO NVDA ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 46,
+          "best_feasible_energy": -11164.114857690887,
+          "best_feasible_objective": 2.945480336302353,
+          "difference": 0.3426472940554959,
+          "found_optimum": false,
+          "feasible_percent": 58.8,
+          "feasible_shots": 29400,
+          "simulation_seconds": 16.623196700005792,
+          "best_feasible_stocks": "BAC COST CRM CSCO DIS GOOGL HD JPM KO MSFT ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 47,
+          "best_feasible_energy": -11163.99368586332,
+          "best_feasible_objective": 3.066652163870458,
+          "difference": 0.46381912162360095,
+          "found_optimum": false,
+          "feasible_percent": 58.716,
+          "feasible_shots": 29358,
+          "simulation_seconds": 25.70408390002558,
+          "best_feasible_stocks": "AAPL AMZN BAC CSCO GOOGL HD JPM KO MA MSFT ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 48,
+          "best_feasible_energy": -11164.096123339083,
+          "best_feasible_objective": 2.9642146881069493,
+          "difference": 0.36138164586009225,
+          "found_optimum": false,
+          "feasible_percent": 58.544,
+          "feasible_shots": 29272,
+          "simulation_seconds": 23.718851700017694,
+          "best_feasible_stocks": "AAPL AMZN BAC COST CSCO GOOGL JPM KO MA MSFT ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 49,
+          "best_feasible_energy": -11164.09280658472,
+          "best_feasible_objective": 2.967531442469408,
+          "difference": 0.36469840022255084,
+          "found_optimum": false,
+          "feasible_percent": 59.17400000000001,
+          "feasible_shots": 29587,
+          "simulation_seconds": 22.495933300000615,
+          "best_feasible_stocks": "AAPL BAC COST CSCO DIS GOOGL HD JPM KO MA MSFT PEP PG V WMT"
+        },
+        {
+          "seed": 50,
+          "best_feasible_energy": -11163.972772556037,
+          "best_feasible_objective": 3.0875654711526295,
+          "difference": 0.4847324289057724,
+          "found_optimum": false,
+          "feasible_percent": 59.08,
+          "feasible_shots": 29540,
+          "simulation_seconds": 16.834266200021375,
+          "best_feasible_stocks": "BAC COST CSCO DIS GOOGL JPM KO MA META MSFT ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 51,
+          "best_feasible_energy": -11164.132259868895,
+          "best_feasible_objective": 2.9280781582947384,
+          "difference": 0.3252451160478813,
+          "found_optimum": false,
+          "feasible_percent": 59.108000000000004,
+          "feasible_shots": 29554,
+          "simulation_seconds": 18.206274700001813,
+          "best_feasible_stocks": "AAPL BAC COST CSCO GOOGL HD JPM KO MA META MSFT ORCL PEP PG WMT"
+        }
+      ],
+      "statistics": {
+        "mean": 2.9400462684561717,
+        "std": 0.14055567897340837,
+        "best": 2.602833042246857,
+        "worst": 3.0875654711526295,
+        "valid_percent": 58.812799999999996,
+        "seconds": 19.46120899001253,
+        "found_optimum": 1
+      }
+    },
+    {
+      "finished_at": "2026-12-31T00:27:16",
+      "optimizer": "Bayesian",
+      "num_stocks": 25,
+      "num_selected": 15,
+      "depth": 2,
+      "shots": 4096,
+      "gammas_scaled": [
+        0.1729074518428727,
+        0.8634836571538038
+      ],
+      "gammas": [
+        0.0013943957331954138,
+        0.006963481992166472
+      ],
+      "betas": [
+        1.305733889611974,
+        -1.504479823044183
+      ],
+      "optimal_objective": 2.602833042246857,
+      "runs": [
+        {
+          "seed": 42,
+          "best_feasible_energy": -11163.800129957828,
+          "best_feasible_objective": 3.260208069361397,
+          "difference": 0.65737502711454,
+          "found_optimum": false,
+          "feasible_percent": 61.474609375,
+          "feasible_shots": 2518,
+          "simulation_seconds": 16.484894199995324,
+          "best_feasible_stocks": "AAPL COST CSCO DIS GOOGL HD JPM KO NFLX NVDA ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 43,
+          "best_feasible_energy": -11163.629885627144,
+          "best_feasible_objective": 3.4304524000453966,
+          "difference": 0.8276193577985396,
+          "found_optimum": false,
+          "feasible_percent": 62.0849609375,
+          "feasible_shots": 2543,
+          "simulation_seconds": 17.88223200000357,
+          "best_feasible_stocks": "AMD BAC COST CRM GOOGL HD JPM KO MA MSFT ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 44,
+          "best_feasible_energy": -11163.693525456114,
+          "best_feasible_objective": 3.3668125710755703,
+          "difference": 0.7639795288287132,
+          "found_optimum": false,
+          "feasible_percent": 61.3525390625,
+          "feasible_shots": 2513,
+          "simulation_seconds": 20.30137520004064,
+          "best_feasible_stocks": "BAC COST CRM CSCO GOOGL JPM KO MA META NFLX ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 45,
+          "best_feasible_energy": -11163.753911691154,
+          "best_feasible_objective": 3.3064263360356563,
+          "difference": 0.7035932937887992,
+          "found_optimum": false,
+          "feasible_percent": 61.6455078125,
+          "feasible_shots": 2525,
+          "simulation_seconds": 20.501557599985972,
+          "best_feasible_stocks": "AAPL BAC COST CSCO GOOGL HD KO MA META NVDA ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 46,
+          "best_feasible_energy": -11164.121754243224,
+          "best_feasible_objective": 2.9385837839654414,
+          "difference": 0.3357507417185843,
+          "found_optimum": false,
+          "feasible_percent": 61.572265625,
+          "feasible_shots": 2522,
+          "simulation_seconds": 19.875161899952218,
+          "best_feasible_stocks": "AAPL COST CRM CSCO GOOGL HD JPM KO MA MSFT ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 47,
+          "best_feasible_energy": -11163.720278668208,
+          "best_feasible_objective": 3.340059358981307,
+          "difference": 0.7372263167344499,
+          "found_optimum": false,
+          "feasible_percent": 61.767578125,
+          "feasible_shots": 2530,
+          "simulation_seconds": 18.51532440003939,
+          "best_feasible_stocks": "AMZN BAC COST CSCO GOOGL HD INTC JPM KO MA MSFT PEP PG V WMT"
+        },
+        {
+          "seed": 48,
+          "best_feasible_energy": -11163.82035196175,
+          "best_feasible_objective": 3.239986065440462,
+          "difference": 0.6371530231936049,
+          "found_optimum": false,
+          "feasible_percent": 61.669921875,
+          "feasible_shots": 2526,
+          "simulation_seconds": 16.94936950004194,
+          "best_feasible_stocks": "AAPL BAC COST CSCO GOOGL HD JPM KO MA META MSFT ORCL PEP V WMT"
+        },
+        {
+          "seed": 49,
+          "best_feasible_energy": -11163.819040743869,
+          "best_feasible_objective": 3.2412972833208187,
+          "difference": 0.6384642410739616,
+          "found_optimum": false,
+          "feasible_percent": 61.4501953125,
+          "feasible_shots": 2517,
+          "simulation_seconds": 19.36523859994486,
+          "best_feasible_stocks": "AAPL BAC COST CRM CSCO GOOGL HD JPM MA MSFT ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 50,
+          "best_feasible_energy": -11163.698647815945,
+          "best_feasible_objective": 3.3616902112444222,
+          "difference": 0.7588571689975652,
+          "found_optimum": false,
+          "feasible_percent": 60.546875,
+          "feasible_shots": 2480,
+          "simulation_seconds": 18.971192799974233,
+          "best_feasible_stocks": "ADBE AMZN BAC COST GOOGL HD JPM KO MA MSFT ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 51,
+          "best_feasible_energy": -11163.836837522418,
+          "best_feasible_objective": 3.2235005047714367,
+          "difference": 0.6206674625245796,
+          "found_optimum": false,
+          "feasible_percent": 61.5478515625,
+          "feasible_shots": 2521,
+          "simulation_seconds": 18.267073099967092,
+          "best_feasible_stocks": "AAPL COST CSCO GOOGL HD JPM KO MA MSFT NFLX NVDA PEP PG V WMT"
+        }
+      ],
+      "statistics": {
+        "mean": 3.270901658424191,
+        "std": 0.1348131541227295,
+        "best": 2.9385837839654414,
+        "worst": 3.4304524000453966,
+        "valid_percent": 61.51123046875,
+        "seconds": 18.711341929994525,
+        "found_optimum": 0
+      }
+    },
+    {
+      "finished_at": "2026-12-31T00:30:44",
+      "optimizer": "Bayesian",
+      "num_stocks": 25,
+      "num_selected": 15,
+      "depth": 2,
+      "shots": 10000,
+      "gammas_scaled": [
+        0.1729074518428727,
+        0.8634836571538038
+      ],
+      "gammas": [
+        0.0013943957331954138,
+        0.006963481992166472
+      ],
+      "betas": [
+        1.305733889611974,
+        -1.504479823044183
+      ],
+      "optimal_objective": 2.602833042246857,
+      "runs": [
+        {
+          "seed": 42,
+          "best_feasible_energy": -11163.800129957828,
+          "best_feasible_objective": 3.260208069361397,
+          "difference": 0.65737502711454,
+          "found_optimum": false,
+          "feasible_percent": 61.42999999999999,
+          "feasible_shots": 6143,
+          "simulation_seconds": 19.093372499919496,
+          "best_feasible_stocks": "AAPL COST CSCO DIS GOOGL HD JPM KO NFLX NVDA ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 43,
+          "best_feasible_energy": -11163.629885627144,
+          "best_feasible_objective": 3.4304524000453966,
+          "difference": 0.8276193577985396,
+          "found_optimum": false,
+          "feasible_percent": 61.67,
+          "feasible_shots": 6167,
+          "simulation_seconds": 20.123413900029846,
+          "best_feasible_stocks": "AMD BAC COST CRM GOOGL HD JPM KO MA MSFT ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 44,
+          "best_feasible_energy": -11164.160907668773,
+          "best_feasible_objective": 2.8994303584167938,
+          "difference": 0.2965973161699367,
+          "found_optimum": false,
+          "feasible_percent": 61.519999999999996,
+          "feasible_shots": 6152,
+          "simulation_seconds": 19.389215199975297,
+          "best_feasible_stocks": "AAPL BAC COST GOOGL HD JPM KO MA MSFT NFLX ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 45,
+          "best_feasible_energy": -11163.753911691154,
+          "best_feasible_objective": 3.3064263360356563,
+          "difference": 0.7035932937887992,
+          "found_optimum": false,
+          "feasible_percent": 61.57,
+          "feasible_shots": 6157,
+          "simulation_seconds": 20.675849799998105,
+          "best_feasible_stocks": "AAPL BAC COST CSCO GOOGL HD KO MA META NVDA ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 46,
+          "best_feasible_energy": -11164.121754243224,
+          "best_feasible_objective": 2.9385837839654414,
+          "difference": 0.3357507417185843,
+          "found_optimum": false,
+          "feasible_percent": 61.27,
+          "feasible_shots": 6127,
+          "simulation_seconds": 22.366823800024576,
+          "best_feasible_stocks": "AAPL COST CRM CSCO GOOGL HD JPM KO MA MSFT ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 47,
+          "best_feasible_energy": -11163.877418820615,
+          "best_feasible_objective": 3.1829192065742973,
+          "difference": 0.5800861643274402,
+          "found_optimum": false,
+          "feasible_percent": 61.650000000000006,
+          "feasible_shots": 6165,
+          "simulation_seconds": 19.729211900033988,
+          "best_feasible_stocks": "BAC COST CSCO DIS GOOGL HD INTC JPM KO MA MSFT ORCL PEP PG WMT"
+        },
+        {
+          "seed": 48,
+          "best_feasible_energy": -11164.097294682868,
+          "best_feasible_objective": 2.9630433443217044,
+          "difference": 0.3602103020748473,
+          "found_optimum": false,
+          "feasible_percent": 61.77,
+          "feasible_shots": 6177,
+          "simulation_seconds": 21.168808899936266,
+          "best_feasible_stocks": "AAPL ADBE BAC COST CSCO GOOGL HD JPM KO MSFT ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 49,
+          "best_feasible_energy": -11163.819040743869,
+          "best_feasible_objective": 3.2412972833208187,
+          "difference": 0.6384642410739616,
+          "found_optimum": false,
+          "feasible_percent": 60.980000000000004,
+          "feasible_shots": 6098,
+          "simulation_seconds": 22.781068800017238,
+          "best_feasible_stocks": "AAPL BAC COST CRM CSCO GOOGL HD JPM MA MSFT ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 50,
+          "best_feasible_energy": -11163.754260266902,
+          "best_feasible_objective": 3.306077760287735,
+          "difference": 0.7032447180408781,
+          "found_optimum": false,
+          "feasible_percent": 61.019999999999996,
+          "feasible_shots": 6102,
+          "simulation_seconds": 21.088817399926484,
+          "best_feasible_stocks": "AAPL BAC COST DIS GOOGL HD INTC JPM KO MSFT ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 51,
+          "best_feasible_energy": -11163.836837522418,
+          "best_feasible_objective": 3.2235005047714367,
+          "difference": 0.6206674625245796,
+          "found_optimum": false,
+          "feasible_percent": 61.33,
+          "feasible_shots": 6133,
+          "simulation_seconds": 19.83823280001525,
+          "best_feasible_stocks": "AAPL COST CSCO GOOGL HD JPM KO MA MSFT NFLX NVDA PEP PG V WMT"
+        }
+      ],
+      "statistics": {
+        "mean": 3.175193904710068,
+        "std": 0.17967175312929384,
+        "best": 2.8994303584167938,
+        "worst": 3.4304524000453966,
+        "valid_percent": 61.42100000000001,
+        "seconds": 20.625481499987654,
+        "found_optimum": 0
+      }
+    },
+    {
+      "finished_at": "2026-12-31T00:33:50",
+      "optimizer": "Bayesian",
+      "num_stocks": 25,
+      "num_selected": 15,
+      "depth": 2,
+      "shots": 15000,
+      "gammas_scaled": [
+        0.1729074518428727,
+        0.8634836571538038
+      ],
+      "gammas": [
+        0.0013943957331954138,
+        0.006963481992166472
+      ],
+      "betas": [
+        1.305733889611974,
+        -1.504479823044183
+      ],
+      "optimal_objective": 2.602833042246857,
+      "runs": [
+        {
+          "seed": 42,
+          "best_feasible_energy": -11163.911105993591,
+          "best_feasible_objective": 3.1492320335983095,
+          "difference": 0.5463989913514524,
+          "found_optimum": false,
+          "feasible_percent": 61.153333333333336,
+          "feasible_shots": 9173,
+          "simulation_seconds": 20.94233999995049,
+          "best_feasible_stocks": "AAPL BAC COST CSCO DIS HD JPM KO MA META ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 43,
+          "best_feasible_energy": -11163.629885627144,
+          "best_feasible_objective": 3.4304524000453966,
+          "difference": 0.8276193577985396,
+          "found_optimum": false,
+          "feasible_percent": 61.406666666666666,
+          "feasible_shots": 9211,
+          "simulation_seconds": 21.21482879994437,
+          "best_feasible_stocks": "AMD BAC COST CRM GOOGL HD JPM KO MA MSFT ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 44,
+          "best_feasible_energy": -11164.160907668773,
+          "best_feasible_objective": 2.8994303584167938,
+          "difference": 0.2965973161699367,
+          "found_optimum": false,
+          "feasible_percent": 61.526666666666664,
+          "feasible_shots": 9229,
+          "simulation_seconds": 17.28717130003497,
+          "best_feasible_stocks": "AAPL BAC COST GOOGL HD JPM KO MA MSFT NFLX ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 45,
+          "best_feasible_energy": -11163.753911691154,
+          "best_feasible_objective": 3.3064263360356563,
+          "difference": 0.7035932937887992,
+          "found_optimum": false,
+          "feasible_percent": 61.62,
+          "feasible_shots": 9243,
+          "simulation_seconds": 16.893697099993005,
+          "best_feasible_stocks": "AAPL BAC COST CSCO GOOGL HD KO MA META NVDA ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 46,
+          "best_feasible_energy": -11164.121754243224,
+          "best_feasible_objective": 2.9385837839654414,
+          "difference": 0.3357507417185843,
+          "found_optimum": false,
+          "feasible_percent": 61.553333333333335,
+          "feasible_shots": 9233,
+          "simulation_seconds": 16.686402900028042,
+          "best_feasible_stocks": "AAPL COST CRM CSCO GOOGL HD JPM KO MA MSFT ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 47,
+          "best_feasible_energy": -11163.877418820615,
+          "best_feasible_objective": 3.1829192065742973,
+          "difference": 0.5800861643274402,
+          "found_optimum": false,
+          "feasible_percent": 61.306666666666665,
+          "feasible_shots": 9196,
+          "simulation_seconds": 17.036935199983418,
+          "best_feasible_stocks": "BAC COST CSCO DIS GOOGL HD INTC JPM KO MA MSFT ORCL PEP PG WMT"
+        },
+        {
+          "seed": 48,
+          "best_feasible_energy": -11164.097294682868,
+          "best_feasible_objective": 2.9630433443217044,
+          "difference": 0.3602103020748473,
+          "found_optimum": false,
+          "feasible_percent": 60.93333333333333,
+          "feasible_shots": 9140,
+          "simulation_seconds": 17.600565600092523,
+          "best_feasible_stocks": "AAPL ADBE BAC COST CSCO GOOGL HD JPM KO MSFT ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 49,
+          "best_feasible_energy": -11163.836755546909,
+          "best_feasible_objective": 3.2235824802810384,
+          "difference": 0.6207494380341814,
+          "found_optimum": false,
+          "feasible_percent": 60.986666666666665,
+          "feasible_shots": 9148,
+          "simulation_seconds": 19.655928799998946,
+          "best_feasible_stocks": "AAPL BAC COST CRM DIS GOOGL HD JPM KO MA MSFT ORCL PEP PG WMT"
+        },
+        {
+          "seed": 50,
+          "best_feasible_energy": -11163.911969527946,
+          "best_feasible_objective": 3.1483684992435883,
+          "difference": 0.5455354569967312,
+          "found_optimum": false,
+          "feasible_percent": 61.24666666666667,
+          "feasible_shots": 9187,
+          "simulation_seconds": 19.803323100088164,
+          "best_feasible_stocks": "ADBE BAC COST CSCO HD JPM KO MA MSFT NFLX ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 51,
+          "best_feasible_energy": -11163.836837522418,
+          "best_feasible_objective": 3.2235005047714367,
+          "difference": 0.6206674625245796,
+          "found_optimum": false,
+          "feasible_percent": 61.199999999999996,
+          "feasible_shots": 9180,
+          "simulation_seconds": 16.293799999984913,
+          "best_feasible_stocks": "AAPL COST CSCO GOOGL HD JPM KO MA MSFT NFLX NVDA PEP PG V WMT"
+        }
+      ],
+      "statistics": {
+        "mean": 3.146553894725366,
+        "std": 0.16909641398510694,
+        "best": 2.8994303584167938,
+        "worst": 3.4304524000453966,
+        "valid_percent": 61.29333333333334,
+        "seconds": 18.341499280009884,
+        "found_optimum": 0
+      }
+    },
+    {
+      "finished_at": "2026-12-31T00:36:56",
+      "optimizer": "Bayesian",
+      "num_stocks": 25,
+      "num_selected": 15,
+      "depth": 2,
+      "shots": 20000,
+      "gammas_scaled": [
+        0.1729074518428727,
+        0.8634836571538038
+      ],
+      "gammas": [
+        0.0013943957331954138,
+        0.006963481992166472
+      ],
+      "betas": [
+        1.305733889611974,
+        -1.504479823044183
+      ],
+      "optimal_objective": 2.602833042246857,
+      "runs": [
+        {
+          "seed": 42,
+          "best_feasible_energy": -11163.911105993591,
+          "best_feasible_objective": 3.1492320335983095,
+          "difference": 0.5463989913514524,
+          "found_optimum": false,
+          "feasible_percent": 61.214999999999996,
+          "feasible_shots": 12243,
+          "simulation_seconds": 18.880586400046013,
+          "best_feasible_stocks": "AAPL BAC COST CSCO DIS HD JPM KO MA META ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 43,
+          "best_feasible_energy": -11163.67020980086,
+          "best_feasible_objective": 3.3901282263286703,
+          "difference": 0.7872951840818132,
+          "found_optimum": false,
+          "feasible_percent": 61.355000000000004,
+          "feasible_shots": 12271,
+          "simulation_seconds": 18.95352980005555,
+          "best_feasible_stocks": "AMD COST CRM CSCO GOOGL HD JPM KO MA MSFT ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 44,
+          "best_feasible_energy": -11164.160907668773,
+          "best_feasible_objective": 2.8994303584167938,
+          "difference": 0.2965973161699367,
+          "found_optimum": false,
+          "feasible_percent": 61.705,
+          "feasible_shots": 12341,
+          "simulation_seconds": 18.035940499976277,
+          "best_feasible_stocks": "AAPL BAC COST GOOGL HD JPM KO MA MSFT NFLX ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 45,
+          "best_feasible_energy": -11163.753911691154,
+          "best_feasible_objective": 3.3064263360356563,
+          "difference": 0.7035932937887992,
+          "found_optimum": false,
+          "feasible_percent": 61.265,
+          "feasible_shots": 12253,
+          "simulation_seconds": 17.099472300033085,
+          "best_feasible_stocks": "AAPL BAC COST CSCO GOOGL HD KO MA META NVDA ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 46,
+          "best_feasible_energy": -11164.121754243224,
+          "best_feasible_objective": 2.9385837839654414,
+          "difference": 0.3357507417185843,
+          "found_optimum": false,
+          "feasible_percent": 61.38,
+          "feasible_shots": 12276,
+          "simulation_seconds": 19.507953300024383,
+          "best_feasible_stocks": "AAPL COST CRM CSCO GOOGL HD JPM KO MA MSFT ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 47,
+          "best_feasible_energy": -11163.877418820615,
+          "best_feasible_objective": 3.1829192065742973,
+          "difference": 0.5800861643274402,
+          "found_optimum": false,
+          "feasible_percent": 61.405,
+          "feasible_shots": 12281,
+          "simulation_seconds": 19.527100199949928,
+          "best_feasible_stocks": "BAC COST CSCO DIS GOOGL HD INTC JPM KO MA MSFT ORCL PEP PG WMT"
+        },
+        {
+          "seed": 48,
+          "best_feasible_energy": -11164.097294682868,
+          "best_feasible_objective": 2.9630433443217044,
+          "difference": 0.3602103020748473,
+          "found_optimum": false,
+          "feasible_percent": 60.875,
+          "feasible_shots": 12175,
+          "simulation_seconds": 17.033696500002407,
+          "best_feasible_stocks": "AAPL ADBE BAC COST CSCO GOOGL HD JPM KO MSFT ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 49,
+          "best_feasible_energy": -11163.836755546909,
+          "best_feasible_objective": 3.2235824802810384,
+          "difference": 0.6207494380341814,
+          "found_optimum": false,
+          "feasible_percent": 60.64000000000001,
+          "feasible_shots": 12128,
+          "simulation_seconds": 16.915972999995574,
+          "best_feasible_stocks": "AAPL BAC COST CRM DIS GOOGL HD JPM KO MA MSFT ORCL PEP PG WMT"
+        },
+        {
+          "seed": 50,
+          "best_feasible_energy": -11163.911969527946,
+          "best_feasible_objective": 3.1483684992435883,
+          "difference": 0.5455354569967312,
+          "found_optimum": false,
+          "feasible_percent": 61.19,
+          "feasible_shots": 12238,
+          "simulation_seconds": 18.018351700040512,
+          "best_feasible_stocks": "ADBE BAC COST CSCO HD JPM KO MA MSFT NFLX ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 51,
+          "best_feasible_energy": -11163.900083598137,
+          "best_feasible_objective": 3.1602544290526566,
+          "difference": 0.5574213868057996,
+          "found_optimum": false,
+          "feasible_percent": 61.595,
+          "feasible_shots": 12319,
+          "simulation_seconds": 18.200762999942526,
+          "best_feasible_stocks": "BAC COST DIS GOOGL HD JPM KO MA META MSFT ORCL PEP PG V WMT"
+        }
+      ],
+      "statistics": {
+        "mean": 3.1361968697818154,
+        "std": 0.15960601244700823,
+        "best": 2.8994303584167938,
+        "worst": 3.3901282263286703,
+        "valid_percent": 61.2625,
+        "seconds": 18.217336670006624,
+        "found_optimum": 0
+      }
+    },
+    {
+      "finished_at": "2026-12-31T00:39:25",
+      "optimizer": "Bayesian",
+      "num_stocks": 25,
+      "num_selected": 15,
+      "depth": 2,
+      "shots": 30000,
+      "gammas_scaled": [
+        0.1729074518428727,
+        0.8634836571538038
+      ],
+      "gammas": [
+        0.0013943957331954138,
+        0.006963481992166472
+      ],
+      "betas": [
+        1.305733889611974,
+        -1.504479823044183
+      ],
+      "optimal_objective": 2.602833042246857,
+      "runs": [
+        {
+          "seed": 42,
+          "best_feasible_energy": -11163.911105993591,
+          "best_feasible_objective": 3.1492320335983095,
+          "difference": 0.5463989913514524,
+          "found_optimum": false,
+          "feasible_percent": 61.24000000000001,
+          "feasible_shots": 18372,
+          "simulation_seconds": 19.65103409998119,
+          "best_feasible_stocks": "AAPL BAC COST CSCO DIS HD JPM KO MA META ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 43,
+          "best_feasible_energy": -11163.75499610017,
+          "best_feasible_objective": 3.305341927019981,
+          "difference": 0.702508884773124,
+          "found_optimum": false,
+          "feasible_percent": 61.60666666666666,
+          "feasible_shots": 18482,
+          "simulation_seconds": 14.123773299972527,
+          "best_feasible_stocks": "AAPL BAC CSCO HD JPM KO MA META MSFT NVDA ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 44,
+          "best_feasible_energy": -11164.160907668773,
+          "best_feasible_objective": 2.8994303584167938,
+          "difference": 0.2965973161699367,
+          "found_optimum": false,
+          "feasible_percent": 61.406666666666666,
+          "feasible_shots": 18422,
+          "simulation_seconds": 14.182662899955176,
+          "best_feasible_stocks": "AAPL BAC COST GOOGL HD JPM KO MA MSFT NFLX ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 45,
+          "best_feasible_energy": -11163.803944477793,
+          "best_feasible_objective": 3.256393549396307,
+          "difference": 0.6535605071494501,
+          "found_optimum": false,
+          "feasible_percent": 61.236666666666665,
+          "feasible_shots": 18371,
+          "simulation_seconds": 13.336658700020052,
+          "best_feasible_stocks": "AAPL AMZN BAC COST CRM CSCO JPM KO MA MSFT ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 46,
+          "best_feasible_energy": -11164.121754243224,
+          "best_feasible_objective": 2.9385837839654414,
+          "difference": 0.3357507417185843,
+          "found_optimum": false,
+          "feasible_percent": 61.370000000000005,
+          "feasible_shots": 18411,
+          "simulation_seconds": 14.528539399965666,
+          "best_feasible_stocks": "AAPL COST CRM CSCO GOOGL HD JPM KO MA MSFT ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 47,
+          "best_feasible_energy": -11163.877418820615,
+          "best_feasible_objective": 3.1829192065742973,
+          "difference": 0.5800861643274402,
+          "found_optimum": false,
+          "feasible_percent": 61.633333333333326,
+          "feasible_shots": 18490,
+          "simulation_seconds": 13.801174399908632,
+          "best_feasible_stocks": "BAC COST CSCO DIS GOOGL HD INTC JPM KO MA MSFT ORCL PEP PG WMT"
+        },
+        {
+          "seed": 48,
+          "best_feasible_energy": -11164.097294682868,
+          "best_feasible_objective": 2.9630433443217044,
+          "difference": 0.3602103020748473,
+          "found_optimum": false,
+          "feasible_percent": 60.93666666666666,
+          "feasible_shots": 18281,
+          "simulation_seconds": 13.260967000038363,
+          "best_feasible_stocks": "AAPL ADBE BAC COST CSCO GOOGL HD JPM KO MSFT ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 49,
+          "best_feasible_energy": -11163.85962411946,
+          "best_feasible_objective": 3.20071390773046,
+          "difference": 0.597880865483603,
+          "found_optimum": false,
+          "feasible_percent": 60.89666666666667,
+          "feasible_shots": 18269,
+          "simulation_seconds": 13.162905099918135,
+          "best_feasible_stocks": "AMZN BAC COST CSCO GOOGL HD INTC JPM KO MSFT ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 50,
+          "best_feasible_energy": -11163.911969527946,
+          "best_feasible_objective": 3.1483684992435883,
+          "difference": 0.5455354569967312,
+          "found_optimum": false,
+          "feasible_percent": 60.96333333333334,
+          "feasible_shots": 18289,
+          "simulation_seconds": 15.744012400042266,
+          "best_feasible_stocks": "ADBE BAC COST CSCO HD JPM KO MA MSFT NFLX ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 51,
+          "best_feasible_energy": -11163.900083598137,
+          "best_feasible_objective": 3.1602544290526566,
+          "difference": 0.5574213868057996,
+          "found_optimum": false,
+          "feasible_percent": 61.480000000000004,
+          "feasible_shots": 18444,
+          "simulation_seconds": 14.427828500047326,
+          "best_feasible_stocks": "BAC COST DIS GOOGL HD JPM KO MA META MSFT ORCL PEP PG V WMT"
+        }
+      ],
+      "statistics": {
+        "mean": 3.120428103931954,
+        "std": 0.1386059416482713,
+        "best": 2.8994303584167938,
+        "worst": 3.305341927019981,
+        "valid_percent": 61.277,
+        "seconds": 14.621955579984933,
+        "found_optimum": 0
+      }
+    },
+    {
+      "finished_at": "2026-12-31T00:42:57",
+      "optimizer": "Bayesian",
+      "num_stocks": 25,
+      "num_selected": 15,
+      "depth": 2,
+      "shots": 50000,
+      "gammas_scaled": [
+        0.1729074518428727,
+        0.8634836571538038
+      ],
+      "gammas": [
+        0.0013943957331954138,
+        0.006963481992166472
+      ],
+      "betas": [
+        1.305733889611974,
+        -1.504479823044183
+      ],
+      "optimal_objective": 2.602833042246857,
+      "runs": [
+        {
+          "seed": 42,
+          "best_feasible_energy": -11164.048917978014,
+          "best_feasible_objective": 3.0114200491752854,
+          "difference": 0.4085870069284283,
+          "found_optimum": false,
+          "feasible_percent": 61.09,
+          "feasible_shots": 30545,
+          "simulation_seconds": 15.259821100044064,
+          "best_feasible_stocks": "AAPL BAC COST CSCO GOOGL HD JPM KO MA NFLX NVDA ORCL PEP PG WMT"
+        },
+        {
+          "seed": 43,
+          "best_feasible_energy": -11163.90419242766,
+          "best_feasible_objective": 3.156145599528827,
+          "difference": 0.5533125572819699,
+          "found_optimum": false,
+          "feasible_percent": 61.332,
+          "feasible_shots": 30666,
+          "simulation_seconds": 20.355780399986543,
+          "best_feasible_stocks": "AAPL BAC CSCO DIS GOOGL HD JPM KO MSFT NVDA ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 44,
+          "best_feasible_energy": -11164.160907668773,
+          "best_feasible_objective": 2.8994303584167938,
+          "difference": 0.2965973161699367,
+          "found_optimum": false,
+          "feasible_percent": 61.39,
+          "feasible_shots": 30695,
+          "simulation_seconds": 17.53472310001962,
+          "best_feasible_stocks": "AAPL BAC COST GOOGL HD JPM KO MA MSFT NFLX ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 45,
+          "best_feasible_energy": -11164.169683759726,
+          "best_feasible_objective": 2.8906542674631055,
+          "difference": 0.2878212252162484,
+          "found_optimum": false,
+          "feasible_percent": 61.21,
+          "feasible_shots": 30605,
+          "simulation_seconds": 22.528721099952236,
+          "best_feasible_stocks": "BAC COST CSCO DIS GOOGL HD JPM KO MA NVDA ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 46,
+          "best_feasible_energy": -11164.121754243224,
+          "best_feasible_objective": 2.9385837839654414,
+          "difference": 0.3357507417185843,
+          "found_optimum": false,
+          "feasible_percent": 61.397999999999996,
+          "feasible_shots": 30699,
+          "simulation_seconds": 24.63030920003075,
+          "best_feasible_stocks": "AAPL COST CRM CSCO GOOGL HD JPM KO MA MSFT ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 47,
+          "best_feasible_energy": -11164.05660354156,
+          "best_feasible_objective": 3.003734485630048,
+          "difference": 0.4009014433831908,
+          "found_optimum": false,
+          "feasible_percent": 61.71,
+          "feasible_shots": 30855,
+          "simulation_seconds": 22.008344699977897,
+          "best_feasible_stocks": "AAPL BAC COST CRM CSCO GOOGL HD JPM KO NVDA ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 48,
+          "best_feasible_energy": -11164.097294682868,
+          "best_feasible_objective": 2.9630433443217044,
+          "difference": 0.3602103020748473,
+          "found_optimum": false,
+          "feasible_percent": 61.124,
+          "feasible_shots": 30562,
+          "simulation_seconds": 21.033637600019574,
+          "best_feasible_stocks": "AAPL ADBE BAC COST CSCO GOOGL HD JPM KO MSFT ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 49,
+          "best_feasible_energy": -11163.85962411946,
+          "best_feasible_objective": 3.20071390773046,
+          "difference": 0.597880865483603,
+          "found_optimum": false,
+          "feasible_percent": 61.00600000000001,
+          "feasible_shots": 30503,
+          "simulation_seconds": 20.566131899948232,
+          "best_feasible_stocks": "AMZN BAC COST CSCO GOOGL HD INTC JPM KO MSFT ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 50,
+          "best_feasible_energy": -11163.999913245707,
+          "best_feasible_objective": 3.060424781482652,
+          "difference": 0.4575917392357951,
+          "found_optimum": false,
+          "feasible_percent": 60.916000000000004,
+          "feasible_shots": 30458,
+          "simulation_seconds": 22.26175579999108,
+          "best_feasible_stocks": "AAPL BAC COST CSCO GOOGL JPM KO MA NFLX NVDA ORCL PEP PG V WMT"
+        },
+        {
+          "seed": 51,
+          "best_feasible_energy": -11163.95100228502,
+          "best_feasible_objective": 3.109335742168696,
+          "difference": 0.5065026999218389,
+          "found_optimum": false,
+          "feasible_percent": 61.522,
+          "feasible_shots": 30761,
+          "simulation_seconds": 18.91625979996752,
+          "best_feasible_stocks": "AAPL ADBE COST CSCO GOOGL HD JPM KO MA MSFT ORCL PEP PG V WMT"
+        }
+      ],
+      "statistics": {
+        "mean": 3.023348631988301,
+        "std": 0.10654902132791183,
+        "best": 2.8906542674631055,
+        "worst": 3.20071390773046,
+        "valid_percent": 61.26980000000001,
+        "seconds": 20.509548469993753,
+        "found_optimum": 0
+      }
+    }
+  ],
+  "exact_chance_per_shot": {
+    "COBYLA": {
+      "p2": {
+        "valid": 0.5327420905748853,
+        "optimum": 1.638651737221272e-07
+      },
+      "p1": {
+        "valid": 0.39878483842516876,
+        "optimum": 1.2249275934177704e-07
+      }
+    },
+    "Powell": {
+      "p2": {
+        "valid": 0.5878135783678416,
+        "optimum": 1.807580918413527e-07
+      },
+      "p1": {
+        "valid": 0.3987806849871117,
+        "optimum": 1.224914897663945e-07
+      }
+    },
+    "L-BFGS-B": {
+      "p2": {
+        "valid": 0.5878964300961544,
+        "optimum": 1.8078315283925243e-07
+      },
+      "p1": {
+        "valid": 0.3987889009330735,
+        "optimum": 1.2249397469779188e-07
+      }
+    },
+    "Bayesian": {
+      "p2": {
+        "valid": 0.6119869530103157,
+        "optimum": 1.8696143241698326e-07
+      },
+      "p1": {
+        "valid": 0.39874983502983347,
+        "optimum": 1.2248190351133787e-07
+      }
+    }
+  }
+}

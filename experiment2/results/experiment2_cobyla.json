@@ -1,0 +1,21 @@
+{
+  "experiment": 2,
+  "finished_at": "2026-12-31T02:32:30",
+  "num_stocks": 30,
+  "num_selected": 18,
+  "optimizer": "COBYLA",
+  "depth": 1,
+  "gamma_scaled": 0.2727664196677005,
+  "gamma": 0.002002390382199767,
+  "beta": -0.2109171709461375,
+  "starting_angles": [
+    0.275,
+    -0.20943951023931962
+  ],
+  "expected_objective": 62.31556768210669,
+  "function_evaluations": 34,
+  "seconds": 0.5259319999022409,
+  "starting_point_seconds": 2.4213322000578046,
+  "converged": true,
+  "message": "Return from COBYLA because the trust region radius reaches its lower bound."
+}
